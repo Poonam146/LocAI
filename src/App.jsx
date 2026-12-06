@@ -1,6 +1,7 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import MainLayout from './components/layout/MainLayout';
+import RequireAuth from './components/auth/RequireAuth';
 
 // Page Imports
 import Home from './pages/Home';
@@ -24,15 +25,15 @@ export function App() {
           <Route path="/" element={<Home />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
-          <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/dashboard" element={<RequireAuth><Dashboard /></RequireAuth>} />
           <Route path="/explore" element={<Explore />} />
           <Route path="/places" element={<Places />} />
           <Route path="/places/:id" element={<PlaceDetails />} />
-          <Route path="/saved" element={<Saved />} />
+          <Route path="/saved" element={<RequireAuth><Saved /></RequireAuth>} />
           <Route path="/trip-planner" element={<TripPlanner />} />
           <Route path="/assistant" element={<Assistant />} />
-          <Route path="/profile" element={<Profile />} />
-          <Route path="/admin" element={<Admin />} />
+          <Route path="/profile" element={<RequireAuth><Profile /></RequireAuth>} />
+          <Route path="/admin" element={<RequireAuth adminOnly><Admin /></RequireAuth>} />
           {/* Catch-all redirect to home */}
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>

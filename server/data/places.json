@@ -1,0 +1,1404 @@
+[
+ {
+  "id": 1,
+  "name": "Roastery Coffee House",
+  "category": "Café",
+  "rating": 4.6,
+  "reviewCount": 1240,
+  "distance": 1.2,
+  "location": "Banjara Hills, Hyderabad",
+  "address": "House 418, Road No. 14, Banjara Hills, Hyderabad, Telangana 500034",
+  "priceRange": "₹₹",
+  "priceValue": 2,
+  "openStatus": "Open Now",
+  "isOpen": true,
+  "description": "A cozy specialty coffee house set in a serene villa with lush courtyard seating. Known for its relaxed atmosphere, artisanal coffee brewing methods, and delicious baked goods. A popular choice for students, remote workers, and casual coffee enthusiasts.",
+  "aiTag": "Great for studying",
+  "aiRecommendation": "LocAI recommends this café because of its high rating, peaceful villa atmosphere, reliable Wi-Fi, and artisanal coffee options under ₹500.",
+  "bestFor": "Studying & Remote Work",
+  "budget": "₹200–₹500",
+  "idealTime": "4 PM – 7 PM",
+  "highlights": [
+   "Specialty Coffee",
+   "Free Wi-Fi",
+   "Power Outlets",
+   "Air Conditioned",
+   "Garden Seating",
+   "Pet Friendly"
+  ],
+  "openingHours": {
+   "Monday": "8:00 AM – 11:00 PM",
+   "Tuesday": "8:00 AM – 11:00 PM",
+   "Wednesday": "8:00 AM – 11:00 PM",
+   "Thursday": "8:00 AM – 11:00 PM",
+   "Friday": "8:00 AM – 12:00 AM",
+   "Saturday": "9:00 AM – 12:00 AM",
+   "Sunday": "9:00 AM – 11:00 PM"
+  },
+  "latitude": 17.415,
+  "longitude": 78.434,
+  "website": "https://roasterycoffee.in",
+  "phone": "+91 98765 43210",
+  "recommendedScore": 96,
+  "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80",
+  "images": [
+   "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1200&q=80",
+   "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80",
+   "https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=80",
+   "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80"
+  ],
+  "reviewSummary": {
+   "summaryText": "Visitors consistently praise the coffee quality, peaceful villa ambience, and friendly service. The most common complaint is limited parking during weekend evening hours.",
+   "pros": [
+    "Exceptional pour-over coffee",
+    "Serene outdoor garden seating",
+    "Reliable Wi-Fi & work desks",
+    "Friendly staff"
+   ],
+   "cons": [
+    "Weekend parking can be crowded",
+    "Slightly busy during peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 101,
+    "name": "Aarav Sharma",
+    "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=150&q=80",
+    "rating": 5,
+    "date": "2 days ago",
+    "text": "Really peaceful place to work. The pour-over coffee was excellent and the garden seating has a wonderful vibe in the evening.",
+    "helpfulCount": 14
+   },
+   {
+    "id": 102,
+    "name": "Priya Patel",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80",
+    "rating": 5,
+    "date": "1 week ago",
+    "text": "My go-to spot for studying in Banjara Hills. Fast Wi-Fi and plenty of charging sockets.",
+    "helpfulCount": 9
+   },
+   {
+    "id": 103,
+    "name": "Rohan Verma",
+    "avatar": "https://images.unsplash.com/photo-1570295999919-56ceb5ecca61?auto=format&fit=crop&w=150&q=80",
+    "rating": 4,
+    "date": "2 weeks ago",
+    "text": "Great coffee and dessert menu! Parking was a bit tight on Sunday evening, but the staff helped out.",
+    "helpfulCount": 5
+   },
+   {
+    "id": 104,
+    "name": "Ananya Reddy",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80",
+    "rating": 4,
+    "date": "3 weeks ago",
+    "text": "Loved the cold brew and cheesecake. A bit crowded on weekends so try coming early afternoon.",
+    "helpfulCount": 7
+   },
+   {
+    "id": 105,
+    "name": "Vikram Rao",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80",
+    "rating": 5,
+    "date": "1 month ago",
+    "text": "Top notch coffee roaster! The atmosphere is super aesthetic and relaxing.",
+    "helpfulCount": 12
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "name": "Spice Route Fine Dining",
+  "category": "Restaurant",
+  "rating": 4.5,
+  "reviewCount": 980,
+  "distance": 2.1,
+  "location": "Jubilee Hills, Hyderabad",
+  "address": "Plot 72, Road No. 36, Jubilee Hills, Hyderabad, Telangana 500033",
+  "priceRange": "₹₹₹",
+  "priceValue": 3,
+  "openStatus": "Open Now",
+  "isOpen": true,
+  "description": "Charming Mediterranean & Indian bistro overlooking the lake with romantic candlelit vibes, live acoustic music, and gourmet curries.",
+  "aiTag": "Perfect for dates",
+  "aiRecommendation": "LocAI recommends Spice Route for date nights due to its intimate lighting, scenic lake views, and exceptional dinner menu.",
+  "bestFor": "Dinner Dates & Celebrations",
+  "budget": "₹1000–₹2000",
+  "idealTime": "7:30 PM – 10:30 PM",
+  "highlights": [
+   "Lake View",
+   "Live Music",
+   "Valet Parking",
+   "Full Bar",
+   "Outdoor Deck",
+   "Romantic Vibe"
+  ],
+  "openingHours": {
+   "Monday": "12:00 PM – 11:30 PM",
+   "Tuesday": "12:00 PM – 11:30 PM",
+   "Wednesday": "12:00 PM – 11:30 PM",
+   "Thursday": "12:00 PM – 11:30 PM",
+   "Friday": "12:00 PM – 12:00 AM",
+   "Saturday": "12:00 PM – 12:00 AM",
+   "Sunday": "12:00 PM – 11:30 PM"
+  },
+  "latitude": 17.432,
+  "longitude": 78.407,
+  "website": "https://spiceroute.in",
+  "phone": "+91 98765 43211",
+  "recommendedScore": 92,
+  "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80",
+  "images": [
+   "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+   "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+   "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80"
+  ],
+  "reviewSummary": {
+   "summaryText": "Guests adore the lakeside deck and ambient candlelight. Food presentation and cocktail selections receive stellar praise.",
+   "pros": [
+    "Stunning lake view deck",
+    "Romantic candlelit ambiance",
+    "Gourmet menu",
+    "Attentive service"
+   ],
+   "cons": [
+    "Prior reservation recommended on weekends",
+    "Higher price bracket"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 201,
+    "name": "Neha Kapoor",
+    "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80",
+    "rating": 5,
+    "date": "3 days ago",
+    "text": "Had an anniversary dinner here on the deck. Unforgettable lake views and delicious food!",
+    "helpfulCount": 18
+   },
+   {
+    "id": 202,
+    "name": "Karan Mehta",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80",
+    "rating": 4,
+    "date": "1 week ago",
+    "text": "Great cocktails and ambient lighting. A bit pricey but worth it for special occasions.",
+    "helpfulCount": 8
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "name": "KBR National Park",
+  "category": "Park",
+  "rating": 4.8,
+  "reviewCount": 3100,
+  "distance": 0.8,
+  "location": "Banjara Hills, Hyderabad",
+  "address": "KBR Park Main Gate, Road No. 2, Banjara Hills, Hyderabad, Telangana 500034",
+  "priceRange": "Free",
+  "priceValue": 1,
+  "openStatus": "Open Now",
+  "isOpen": true,
+  "description": "A vast 390-acre urban forest sanctuary in the heart of Hyderabad. Features paved jogging trails, lush flora, peacock sightings, and serene greenery.",
+  "aiTag": "Family friendly",
+  "aiRecommendation": "LocAI recommends KBR Park for morning workouts, family nature walks, and fresh air close to Banjara Hills.",
+  "bestFor": "Morning Walks & Bird Watching",
+  "budget": "Free / ₹20 Entry",
+  "idealTime": "6 AM – 9 AM",
+  "highlights": [
+   "Jogging Track",
+   "Wild Life / Peacocks",
+   "Seating Benches",
+   "Fresh Air",
+   "Drinking Water",
+   "Parking"
+  ],
+  "openingHours": {
+   "Monday": "5:30 AM – 10:00 AM, 4:00 PM – 6:30 PM",
+   "Tuesday": "5:30 AM – 10:00 AM, 4:00 PM – 6:30 PM",
+   "Wednesday": "5:30 AM – 10:00 AM, 4:00 PM – 6:30 PM",
+   "Thursday": "5:30 AM – 10:00 AM, 4:00 PM – 6:30 PM",
+   "Friday": "5:30 AM – 10:00 AM, 4:00 PM – 6:30 PM",
+   "Saturday": "5:30 AM – 10:00 AM, 4:30 PM – 6:30 PM",
+   "Sunday": "5:30 AM – 10:00 AM, 4:30 PM – 6:30 PM"
+  },
+  "latitude": 17.419,
+  "longitude": 78.428,
+  "website": "https://telanganatourism.gov.in",
+  "phone": "+91 98765 43212",
+  "recommendedScore": 98,
+  "image": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=800&q=80",
+  "images": [
+   "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?auto=format&fit=crop&w=1200&q=80",
+   "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+  ],
+  "reviewSummary": {
+   "summaryText": "Walkers and joggers rate KBR Park as the green lung of the city. Clean tracks and frequent peacock sightings make it a favorite.",
+   "pros": [
+    "Clean 5km walkway",
+    "Abundant peacocks & birds",
+    "Peaceful natural environment"
+   ],
+   "cons": [
+    "Closes during mid-day hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 301,
+    "name": "Siddharth Rao",
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=150&q=80",
+    "rating": 5,
+    "date": "4 days ago",
+    "text": "Best place for a morning jog! Clean air, lots of peacocks, and very well maintained.",
+    "helpfulCount": 22
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "name": "Heritage Palace Fort",
+  "category": "Tourist Place",
+  "rating": 4.9,
+  "reviewCount": 4520,
+  "distance": 5.1,
+  "location": "Old City, Hyderabad",
+  "address": "Ibrahim Bagh, Old City, Hyderabad, Telangana 500008",
+  "priceRange": "₹",
+  "priceValue": 1,
+  "openStatus": "Closes at 6 PM",
+  "isOpen": true,
+  "description": "Magnificent 16th-century fortress known for its acoustic engineering, royal palaces, and evening light & sound shows.",
+  "aiTag": "Great ambience",
+  "aiRecommendation": "LocAI recommends visiting during late afternoon to tour the royal halls followed by the evening light show.",
+  "bestFor": "History Buffs & Photography",
+  "budget": "₹50–₹100",
+  "idealTime": "4 PM – 7 PM",
+  "highlights": [
+   "Acoustic Echo System",
+   "Panoramic City View",
+   "Light & Sound Show",
+   "Guided Tours",
+   "Photography"
+  ],
+  "openingHours": {
+   "Monday": "9:00 AM – 5:30 PM",
+   "Tuesday": "9:00 AM – 5:30 PM",
+   "Wednesday": "9:00 AM – 5:30 PM",
+   "Thursday": "9:00 AM – 5:30 PM",
+   "Friday": "9:00 AM – 5:30 PM",
+   "Saturday": "9:00 AM – 6:00 PM",
+   "Sunday": "9:00 AM – 6:00 PM"
+  },
+  "latitude": 17.383,
+  "longitude": 78.401,
+  "website": "https://telanganatourism.gov.in",
+  "phone": "+91 98765 43213",
+  "recommendedScore": 95,
+  "image": "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=800&q=80",
+  "images": [
+   "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=1200&q=80",
+   "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=800&q=80"
+  ],
+  "reviewSummary": {
+   "summaryText": "Visitors are awed by the architectural history and acoustic clap system. A must-see destination in Hyderabad.",
+   "pros": [
+    "Historic grandeur",
+    "Amazing acoustic design",
+    "Great sunset viewpoint"
+   ],
+   "cons": [
+    "Involves moderate walking & stairs"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 401,
+    "name": "Meera Deshmukh",
+    "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80",
+    "rating": 5,
+    "date": "5 days ago",
+    "text": "Incredible history! The acoustic echo trick at the gate really works. The sunset view of the city is breathtaking.",
+    "helpfulCount": 31
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "name": "The Grand Zenith Resort",
+  "category": "Hotel",
+  "rating": 4.7,
+  "reviewCount": 860,
+  "distance": 3.4,
+  "location": "Financial District, Hyderabad",
+  "address": "Nanakramguda, Financial District, Gachibowli, Hyderabad, Telangana 500032",
+  "priceRange": "₹₹₹₹",
+  "priceValue": 4,
+  "openStatus": "Open Now",
+  "isOpen": true,
+  "description": "5-star luxury resort featuring rooftop infinity pools, multi-cuisine restaurants, tranquil spa pavilions, and opulent suites.",
+  "aiTag": "Great ambience",
+  "aiRecommendation": "LocAI recommends Grand Zenith for luxurious staycations, corporate retreats, and relaxing weekend spa stays.",
+  "bestFor": "Luxury Staycations & Spa",
+  "budget": "₹8000–₹15000",
+  "idealTime": "24 Hours",
+  "highlights": [
+   "Infinity Pool",
+   "Luxury Spa",
+   "24/7 Room Service",
+   "Valet Parking",
+   "Fitness Center",
+   "Fine Dining"
+  ],
+  "openingHours": {
+   "Monday": "Open 24 Hours",
+   "Tuesday": "Open 24 Hours",
+   "Wednesday": "Open 24 Hours",
+   "Thursday": "Open 24 Hours",
+   "Friday": "Open 24 Hours",
+   "Saturday": "Open 24 Hours",
+   "Sunday": "Open 24 Hours"
+  },
+  "latitude": 17.441,
+  "longitude": 78.348,
+  "website": "https://grandzenithresort.com",
+  "phone": "+91 98765 43214",
+  "recommendedScore": 89,
+  "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80",
+  "images": [
+   "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80",
+   "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80"
+  ],
+  "reviewSummary": {
+   "summaryText": "Guests consistently praise the rooftop pool, plush beds, and attentive concierge service.",
+   "pros": [
+    "Stunning infinity pool",
+    "Spacious plush rooms",
+    "Excellent breakfast buffet"
+   ],
+   "cons": [
+    "Premium price point"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 501,
+    "name": "Kabir Singhania",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80",
+    "rating": 5,
+    "date": "1 week ago",
+    "text": "Top-tier luxury! The pool view over Financial District is unbeatable.",
+    "helpfulCount": 15
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "name": "Forum Galleria Mall",
+  "category": "Shopping",
+  "rating": 4.4,
+  "reviewCount": 2150,
+  "distance": 4,
+  "location": "Kukatpally, Hyderabad",
+  "address": "Kukatpally Housing Board Colony, Hyderabad, Telangana 500072",
+  "priceRange": "₹₹",
+  "priceValue": 2,
+  "openStatus": "Open Now",
+  "isOpen": true,
+  "description": "Premier shopping mall featuring international fashion brands, IMAX cinema, bowling alley, and expansive food court.",
+  "aiTag": "Budget friendly",
+  "aiRecommendation": "LocAI recommends Forum Galleria for weekend shopping sprees, family movie outings, and dining choices.",
+  "bestFor": "Shopping & Entertainment",
+  "budget": "₹500–₹2000",
+  "idealTime": "2 PM – 9 PM",
+  "highlights": [
+   "IMAX Theater",
+   "Global Fashion Brands",
+   "Food Court",
+   "Bowling Alley",
+   "Underground Parking",
+   "Kids Zone"
+  ],
+  "openingHours": {
+   "Monday": "10:00 AM – 10:00 PM",
+   "Tuesday": "10:00 AM – 10:00 PM",
+   "Wednesday": "10:00 AM – 10:00 PM",
+   "Thursday": "10:00 AM – 10:00 PM",
+   "Friday": "10:00 AM – 10:30 PM",
+   "Saturday": "10:00 AM – 11:00 PM",
+   "Sunday": "10:00 AM – 11:00 PM"
+  },
+  "latitude": 17.484,
+  "longitude": 78.388,
+  "website": "https://forumgalleria.com",
+  "phone": "+91 98765 43215",
+  "recommendedScore": 85,
+  "image": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80",
+  "images": [
+   "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=1200&q=80"
+  ],
+  "reviewSummary": {
+   "summaryText": "Great mix of shopping stores and movie screens. Food court has excellent variety.",
+   "pros": [
+    "Wide store selection",
+    "Clean IMAX screens",
+    "Family friendly atmosphere"
+   ],
+   "cons": [
+    "Parking queue on Sunday evenings"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 601,
+    "name": "Divya Iyer",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80",
+    "rating": 4,
+    "date": "2 weeks ago",
+    "text": "Great mall for weekend shopping. Lots of clothing choices and clean food court.",
+    "helpfulCount": 11
+   }
+  ]
+ },
+ {
+  "reviewCount": 18200,
+  "priceValue": 1,
+  "isOpen": true,
+  "openStatus": "Open Now",
+  "idealTime": "9 AM – 11 AM",
+  "website": "",
+  "phone": "+91 98765 41007",
+  "recommendedScore": 85,
+  "highlights": [
+   "Iconic Monument",
+   "Laad Bazaar",
+   "Street Food",
+   "Photography"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80"
+  ],
+  "aiRecommendation": "LocAI recommends Charminar for history & street food — strong ratings and a convenient location.",
+  "reviewSummary": {
+   "summaryText": "Visitors rate Charminar highly overall. Most praise focuses on iconic monument.",
+   "pros": [
+    "Iconic Monument",
+    "Laad Bazaar",
+    "Street Food"
+   ],
+   "cons": [
+    "Can get busy at peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 701,
+    "name": "Local Guide",
+    "avatar": "",
+    "rating": 5,
+    "date": "1 week ago",
+    "text": "Good experience at Charminar. Would recommend for history & street food.",
+    "helpfulCount": 4
+   }
+  ],
+  "id": 7,
+  "name": "Charminar",
+  "category": "Tourist Place",
+  "rating": 4.7,
+  "distance": 6.2,
+  "location": "Old City, Hyderabad",
+  "budget": "₹0–₹100",
+  "aiTag": "Great ambience",
+  "bestFor": "History & Street Food",
+  "description": "The 16th-century monument and symbol of Hyderabad, surrounded by the Laad Bazaar bangle market and street food stalls.",
+  "latitude": 17.3616,
+  "longitude": 78.4747,
+  "image": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80",
+  "hours": "9:30 AM – 5:30 PM",
+  "priceRange": "₹",
+  "openingHours": {
+   "Monday": "9:30 AM – 5:30 PM",
+   "Tuesday": "9:30 AM – 5:30 PM",
+   "Wednesday": "9:30 AM – 5:30 PM",
+   "Thursday": "9:30 AM – 5:30 PM",
+   "Friday": "9:30 AM – 5:30 PM",
+   "Saturday": "9:30 AM – 5:30 PM",
+   "Sunday": "9:30 AM – 5:30 PM"
+  },
+  "address": "Old City, Hyderabad, Telangana"
+ },
+ {
+  "reviewCount": 9400,
+  "priceValue": 1,
+  "isOpen": true,
+  "openStatus": "Open Now",
+  "idealTime": "11 AM – 2 PM",
+  "website": "",
+  "phone": "+91 98765 41008",
+  "recommendedScore": 83,
+  "highlights": [
+   "Rare Artefacts",
+   "Air Conditioned",
+   "Guided Tours",
+   "Photography Restricted"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80"
+  ],
+  "aiRecommendation": "LocAI recommends Salar Jung Museum for art, history & rainy days — strong ratings and a convenient location.",
+  "reviewSummary": {
+   "summaryText": "Visitors rate Salar Jung Museum highly overall. Most praise focuses on rare artefacts.",
+   "pros": [
+    "Rare Artefacts",
+    "Air Conditioned",
+    "Guided Tours"
+   ],
+   "cons": [
+    "Can get busy at peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 801,
+    "name": "Local Guide",
+    "avatar": "",
+    "rating": 5,
+    "date": "1 week ago",
+    "text": "Good experience at Salar Jung Museum. Would recommend for art, history & rainy days.",
+    "helpfulCount": 4
+   }
+  ],
+  "id": 8,
+  "name": "Salar Jung Museum",
+  "category": "Tourist Place",
+  "rating": 4.6,
+  "distance": 5.8,
+  "location": "Darulshifa, Hyderabad",
+  "budget": "₹20–₹150",
+  "aiTag": "Family friendly",
+  "bestFor": "Art, History & Rainy Days",
+  "description": "One of the largest one-man collections of antiques in the world, with galleries spanning Indian, Asian and European art.",
+  "latitude": 17.3713,
+  "longitude": 78.4804,
+  "image": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80",
+  "hours": "10:00 AM – 5:00 PM",
+  "priceRange": "₹",
+  "openingHours": {
+   "Monday": "10:00 AM – 5:00 PM",
+   "Tuesday": "10:00 AM – 5:00 PM",
+   "Wednesday": "10:00 AM – 5:00 PM",
+   "Thursday": "10:00 AM – 5:00 PM",
+   "Friday": "10:00 AM – 5:00 PM",
+   "Saturday": "10:00 AM – 5:00 PM",
+   "Sunday": "10:00 AM – 5:00 PM"
+  },
+  "address": "Darulshifa, Hyderabad, Telangana"
+ },
+ {
+  "reviewCount": 12100,
+  "priceValue": 1,
+  "isOpen": true,
+  "openStatus": "Open Now",
+  "idealTime": "5 PM – 8 PM",
+  "website": "",
+  "phone": "+91 98765 41009",
+  "recommendedScore": 81,
+  "highlights": [
+   "Sunset Views",
+   "Boating",
+   "Buddha Statue",
+   "Food Stalls"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80"
+  ],
+  "aiRecommendation": "LocAI recommends Hussain Sagar Lake & Necklace Road for sunset walks & boating — strong ratings and a convenient location.",
+  "reviewSummary": {
+   "summaryText": "Visitors rate Hussain Sagar Lake & Necklace Road highly overall. Most praise focuses on sunset views.",
+   "pros": [
+    "Sunset Views",
+    "Boating",
+    "Buddha Statue"
+   ],
+   "cons": [
+    "Can get busy at peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 901,
+    "name": "Local Guide",
+    "avatar": "",
+    "rating": 5,
+    "date": "1 week ago",
+    "text": "Good experience at Hussain Sagar Lake & Necklace Road. Would recommend for sunset walks & boating.",
+    "helpfulCount": 4
+   }
+  ],
+  "id": 9,
+  "name": "Hussain Sagar Lake & Necklace Road",
+  "category": "Tourist Place",
+  "rating": 4.5,
+  "distance": 3.1,
+  "location": "Tank Bund, Hyderabad",
+  "budget": "₹0–₹300",
+  "aiTag": "Perfect for dates",
+  "bestFor": "Sunset Walks & Boating",
+  "description": "A heart-shaped lake with the Buddha statue, a lakefront promenade on Necklace Road and evening boat rides.",
+  "latitude": 17.4239,
+  "longitude": 78.4738,
+  "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80",
+  "hours": "6:00 AM – 10:00 PM",
+  "priceRange": "₹",
+  "openingHours": {
+   "Monday": "6:00 AM – 10:00 PM",
+   "Tuesday": "6:00 AM – 10:00 PM",
+   "Wednesday": "6:00 AM – 10:00 PM",
+   "Thursday": "6:00 AM – 10:00 PM",
+   "Friday": "6:00 AM – 10:00 PM",
+   "Saturday": "6:00 AM – 10:00 PM",
+   "Sunday": "6:00 AM – 10:00 PM"
+  },
+  "address": "Tank Bund, Hyderabad, Telangana"
+ },
+ {
+  "reviewCount": 8800,
+  "priceValue": 2,
+  "isOpen": true,
+  "openStatus": "Open Now",
+  "idealTime": "1 PM – 3 PM",
+  "website": "",
+  "phone": "+91 98765 41010",
+  "recommendedScore": 79,
+  "highlights": [
+   "Dum Biryani",
+   "Kebabs",
+   "Family Seating",
+   "Quick Service"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80"
+  ],
+  "aiRecommendation": "LocAI recommends Bawarchi Biryani House for biryani lovers & groups — strong ratings and a convenient location.",
+  "reviewSummary": {
+   "summaryText": "Visitors rate Bawarchi Biryani House highly overall. Most praise focuses on dum biryani.",
+   "pros": [
+    "Dum Biryani",
+    "Kebabs",
+    "Family Seating"
+   ],
+   "cons": [
+    "Can get busy at peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 1001,
+    "name": "Local Guide",
+    "avatar": "",
+    "rating": 4,
+    "date": "1 week ago",
+    "text": "Good experience at Bawarchi Biryani House. Would recommend for biryani lovers & groups.",
+    "helpfulCount": 4
+   }
+  ],
+  "id": 10,
+  "name": "Bawarchi Biryani House",
+  "category": "Restaurant",
+  "rating": 4.4,
+  "distance": 2.6,
+  "location": "RTC X Roads, Hyderabad",
+  "budget": "₹250–₹500",
+  "aiTag": "Budget friendly",
+  "bestFor": "Biryani Lovers & Groups",
+  "description": "A busy local favourite for Hyderabadi dum biryani, kebabs and haleem in season.",
+  "latitude": 17.4062,
+  "longitude": 78.4965,
+  "image": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80",
+  "hours": "11:00 AM – 11:30 PM",
+  "priceRange": "₹₹",
+  "openingHours": {
+   "Monday": "11:00 AM – 11:30 PM",
+   "Tuesday": "11:00 AM – 11:30 PM",
+   "Wednesday": "11:00 AM – 11:30 PM",
+   "Thursday": "11:00 AM – 11:30 PM",
+   "Friday": "11:00 AM – 11:30 PM",
+   "Saturday": "11:00 AM – 11:30 PM",
+   "Sunday": "11:00 AM – 11:30 PM"
+  },
+  "address": "RTC X Roads, Hyderabad, Telangana"
+ },
+ {
+  "reviewCount": 3100,
+  "priceValue": 1,
+  "isOpen": true,
+  "openStatus": "Open Now",
+  "idealTime": "8 AM – 10 AM",
+  "website": "",
+  "phone": "+91 98765 41011",
+  "recommendedScore": 77,
+  "highlights": [
+   "Pure Veg",
+   "Dosas",
+   "Quick Service",
+   "Value for Money"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80"
+  ],
+  "aiRecommendation": "LocAI recommends Chutneys Veg Kitchen for south indian breakfast — strong ratings and a convenient location.",
+  "reviewSummary": {
+   "summaryText": "Visitors rate Chutneys Veg Kitchen highly overall. Most praise focuses on pure veg.",
+   "pros": [
+    "Pure Veg",
+    "Dosas",
+    "Quick Service"
+   ],
+   "cons": [
+    "Can get busy at peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 1101,
+    "name": "Local Guide",
+    "avatar": "",
+    "rating": 4,
+    "date": "1 week ago",
+    "text": "Good experience at Chutneys Veg Kitchen. Would recommend for south indian breakfast.",
+    "helpfulCount": 4
+   }
+  ],
+  "id": 11,
+  "name": "Chutneys Veg Kitchen",
+  "category": "Restaurant",
+  "rating": 4.3,
+  "distance": 1.9,
+  "location": "Jubilee Hills, Hyderabad",
+  "budget": "₹150–₹350",
+  "aiTag": "Budget friendly",
+  "bestFor": "South Indian Breakfast",
+  "description": "Pure-veg South Indian restaurant known for dosas, idlis and a wide range of chutneys.",
+  "latitude": 17.4326,
+  "longitude": 78.4071,
+  "image": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80",
+  "hours": "7:00 AM – 10:30 PM",
+  "priceRange": "₹",
+  "openingHours": {
+   "Monday": "7:00 AM – 10:30 PM",
+   "Tuesday": "7:00 AM – 10:30 PM",
+   "Wednesday": "7:00 AM – 10:30 PM",
+   "Thursday": "7:00 AM – 10:30 PM",
+   "Friday": "7:00 AM – 10:30 PM",
+   "Saturday": "7:00 AM – 10:30 PM",
+   "Sunday": "7:00 AM – 10:30 PM"
+  },
+  "address": "Jubilee Hills, Hyderabad, Telangana"
+ },
+ {
+  "reviewCount": 960,
+  "priceValue": 2,
+  "isOpen": true,
+  "openStatus": "Open Now",
+  "idealTime": "3 PM – 7 PM",
+  "website": "",
+  "phone": "+91 98765 41012",
+  "recommendedScore": 81,
+  "highlights": [
+   "Book Library",
+   "Quiet Zone",
+   "Free Wi-Fi",
+   "Power Outlets"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80"
+  ],
+  "aiRecommendation": "LocAI recommends Bookworm Café & Library for reading, studying & quiet dates — strong ratings and a convenient location.",
+  "reviewSummary": {
+   "summaryText": "Visitors rate Bookworm Café & Library highly overall. Most praise focuses on book library.",
+   "pros": [
+    "Book Library",
+    "Quiet Zone",
+    "Free Wi-Fi"
+   ],
+   "cons": [
+    "Can get busy at peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 1201,
+    "name": "Local Guide",
+    "avatar": "",
+    "rating": 5,
+    "date": "1 week ago",
+    "text": "Good experience at Bookworm Café & Library. Would recommend for reading, studying & quiet dates.",
+    "helpfulCount": 4
+   }
+  ],
+  "id": 12,
+  "name": "Bookworm Café & Library",
+  "category": "Café",
+  "rating": 4.5,
+  "distance": 1.7,
+  "location": "Madhapur, Hyderabad",
+  "budget": "₹150–₹400",
+  "aiTag": "Great for studying",
+  "bestFor": "Reading, Studying & Quiet Dates",
+  "description": "A quiet book café with shelves of novels, comfortable corners and filter coffee under ₹200.",
+  "latitude": 17.4486,
+  "longitude": 78.3908,
+  "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80",
+  "hours": "9:00 AM – 10:00 PM",
+  "priceRange": "₹₹",
+  "openingHours": {
+   "Monday": "9:00 AM – 10:00 PM",
+   "Tuesday": "9:00 AM – 10:00 PM",
+   "Wednesday": "9:00 AM – 10:00 PM",
+   "Thursday": "9:00 AM – 10:00 PM",
+   "Friday": "9:00 AM – 10:00 PM",
+   "Saturday": "9:00 AM – 10:00 PM",
+   "Sunday": "9:00 AM – 10:00 PM"
+  },
+  "address": "Madhapur, Hyderabad, Telangana"
+ },
+ {
+  "reviewCount": 1420,
+  "priceValue": 3,
+  "isOpen": true,
+  "openStatus": "Open Now",
+  "idealTime": "6 PM – 9 PM",
+  "website": "",
+  "phone": "+91 98765 41013",
+  "recommendedScore": 76,
+  "highlights": [
+   "Rooftop Seating",
+   "Live Music",
+   "Cold Brew",
+   "Skyline View"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80"
+  ],
+  "aiRecommendation": "LocAI recommends Terrace Brew Rooftop for rooftop evenings & dates — strong ratings and a convenient location.",
+  "reviewSummary": {
+   "summaryText": "Visitors rate Terrace Brew Rooftop highly overall. Most praise focuses on rooftop seating.",
+   "pros": [
+    "Rooftop Seating",
+    "Live Music",
+    "Cold Brew"
+   ],
+   "cons": [
+    "Can get busy at peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 1301,
+    "name": "Local Guide",
+    "avatar": "",
+    "rating": 4,
+    "date": "1 week ago",
+    "text": "Good experience at Terrace Brew Rooftop. Would recommend for rooftop evenings & dates.",
+    "helpfulCount": 4
+   }
+  ],
+  "id": 13,
+  "name": "Terrace Brew Rooftop",
+  "category": "Café",
+  "rating": 4.2,
+  "distance": 2.9,
+  "location": "Hitech City, Hyderabad",
+  "budget": "₹400–₹900",
+  "aiTag": "Perfect for dates",
+  "bestFor": "Rooftop Evenings & Dates",
+  "description": "Rooftop café with skyline views, live acoustic nights and specialty cold brews.",
+  "latitude": 17.4435,
+  "longitude": 78.3772,
+  "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80",
+  "hours": "11:00 AM – 12:00 AM",
+  "priceRange": "₹₹₹",
+  "openingHours": {
+   "Monday": "11:00 AM – 12:00 AM",
+   "Tuesday": "11:00 AM – 12:00 AM",
+   "Wednesday": "11:00 AM – 12:00 AM",
+   "Thursday": "11:00 AM – 12:00 AM",
+   "Friday": "11:00 AM – 12:00 AM",
+   "Saturday": "11:00 AM – 12:00 AM",
+   "Sunday": "11:00 AM – 12:00 AM"
+  },
+  "address": "Hitech City, Hyderabad, Telangana"
+ },
+ {
+  "reviewCount": 2200,
+  "priceValue": 1,
+  "isOpen": true,
+  "openStatus": "Open Now",
+  "idealTime": "5 PM – 8 PM",
+  "website": "",
+  "phone": "+91 98765 41014",
+  "recommendedScore": 77,
+  "highlights": [
+   "Play Area",
+   "Laser Show",
+   "Walking Track",
+   "Snack Stalls"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80"
+  ],
+  "aiRecommendation": "LocAI recommends Lumbini Family Park for kids, picnics & evening walks — strong ratings and a convenient location.",
+  "reviewSummary": {
+   "summaryText": "Visitors rate Lumbini Family Park highly overall. Most praise focuses on play area.",
+   "pros": [
+    "Play Area",
+    "Laser Show",
+    "Walking Track"
+   ],
+   "cons": [
+    "Can get busy at peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 1401,
+    "name": "Local Guide",
+    "avatar": "",
+    "rating": 4,
+    "date": "1 week ago",
+    "text": "Good experience at Lumbini Family Park. Would recommend for kids, picnics & evening walks.",
+    "helpfulCount": 4
+   }
+  ],
+  "id": 14,
+  "name": "Lumbini Family Park",
+  "category": "Park",
+  "rating": 4.3,
+  "distance": 3.3,
+  "location": "Lakdikapul, Hyderabad",
+  "budget": "₹0–₹100",
+  "aiTag": "Family friendly",
+  "bestFor": "Kids, Picnics & Evening Walks",
+  "description": "Lakeside park with play areas, laser shows and walking paths — popular with families on weekends.",
+  "latitude": 17.4101,
+  "longitude": 78.4741,
+  "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80",
+  "hours": "6:00 AM – 9:00 PM",
+  "priceRange": "₹",
+  "openingHours": {
+   "Monday": "6:00 AM – 9:00 PM",
+   "Tuesday": "6:00 AM – 9:00 PM",
+   "Wednesday": "6:00 AM – 9:00 PM",
+   "Thursday": "6:00 AM – 9:00 PM",
+   "Friday": "6:00 AM – 9:00 PM",
+   "Saturday": "6:00 AM – 9:00 PM",
+   "Sunday": "6:00 AM – 9:00 PM"
+  },
+  "address": "Lakdikapul, Hyderabad, Telangana"
+ },
+ {
+  "reviewCount": 5400,
+  "priceValue": 3,
+  "isOpen": true,
+  "openStatus": "Open Now",
+  "idealTime": "Any time",
+  "website": "",
+  "phone": "+91 98765 41015",
+  "recommendedScore": 81,
+  "highlights": [
+   "24x7 Emergency",
+   "Ambulance",
+   "In-house Pharmacy",
+   "ICU"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80"
+  ],
+  "aiRecommendation": "LocAI recommends Apollo Care Hospital for 24x7 emergency & specialists — strong ratings and a convenient location.",
+  "reviewSummary": {
+   "summaryText": "Visitors rate Apollo Care Hospital highly overall. Most praise focuses on 24x7 emergency.",
+   "pros": [
+    "24x7 Emergency",
+    "Ambulance",
+    "In-house Pharmacy"
+   ],
+   "cons": [
+    "Can get busy at peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 1501,
+    "name": "Local Guide",
+    "avatar": "",
+    "rating": 5,
+    "date": "1 week ago",
+    "text": "Good experience at Apollo Care Hospital. Would recommend for 24x7 emergency & specialists.",
+    "helpfulCount": 4
+   }
+  ],
+  "id": 15,
+  "name": "Apollo Care Hospital",
+  "category": "Hospital",
+  "rating": 4.5,
+  "distance": 2.2,
+  "location": "Jubilee Hills, Hyderabad",
+  "budget": "₹500–₹3000",
+  "aiTag": "Family friendly",
+  "bestFor": "24x7 Emergency & Specialists",
+  "description": "Multi-speciality hospital with a 24x7 emergency department, pharmacy and ambulance service.",
+  "latitude": 17.4128,
+  "longitude": 78.4111,
+  "image": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80",
+  "hours": "Open 24 Hours",
+  "priceRange": "₹₹₹",
+  "openingHours": {
+   "Monday": "Open 24 Hours",
+   "Tuesday": "Open 24 Hours",
+   "Wednesday": "Open 24 Hours",
+   "Thursday": "Open 24 Hours",
+   "Friday": "Open 24 Hours",
+   "Saturday": "Open 24 Hours",
+   "Sunday": "Open 24 Hours"
+  },
+  "address": "Jubilee Hills, Hyderabad, Telangana"
+ },
+ {
+  "reviewCount": 640,
+  "priceValue": 1,
+  "isOpen": true,
+  "openStatus": "Open Now",
+  "idealTime": "Morning",
+  "website": "",
+  "phone": "+91 98765 41016",
+  "recommendedScore": 74,
+  "highlights": [
+   "General Physician",
+   "Lab Tests",
+   "Vaccinations",
+   "Pharmacy"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80"
+  ],
+  "aiRecommendation": "LocAI recommends Care Community Clinic for general check-ups — strong ratings and a convenient location.",
+  "reviewSummary": {
+   "summaryText": "Visitors rate Care Community Clinic highly overall. Most praise focuses on general physician.",
+   "pros": [
+    "General Physician",
+    "Lab Tests",
+    "Vaccinations"
+   ],
+   "cons": [
+    "Can get busy at peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 1601,
+    "name": "Local Guide",
+    "avatar": "",
+    "rating": 4,
+    "date": "1 week ago",
+    "text": "Good experience at Care Community Clinic. Would recommend for general check-ups.",
+    "helpfulCount": 4
+   }
+  ],
+  "id": 16,
+  "name": "Care Community Clinic",
+  "category": "Hospital",
+  "rating": 4.1,
+  "distance": 0.9,
+  "location": "Banjara Hills, Hyderabad",
+  "budget": "₹200–₹600",
+  "aiTag": "Budget friendly",
+  "bestFor": "General Check-ups",
+  "description": "Neighbourhood clinic for general consultations, lab tests and vaccinations.",
+  "latitude": 17.4132,
+  "longitude": 78.4368,
+  "image": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80",
+  "hours": "8:00 AM – 9:00 PM",
+  "priceRange": "₹",
+  "openingHours": {
+   "Monday": "8:00 AM – 9:00 PM",
+   "Tuesday": "8:00 AM – 9:00 PM",
+   "Wednesday": "8:00 AM – 9:00 PM",
+   "Thursday": "8:00 AM – 9:00 PM",
+   "Friday": "8:00 AM – 9:00 PM",
+   "Saturday": "8:00 AM – 9:00 PM",
+   "Sunday": "8:00 AM – 9:00 PM"
+  },
+  "address": "Banjara Hills, Hyderabad, Telangana"
+ },
+ {
+  "reviewCount": 14500,
+  "priceValue": 1,
+  "isOpen": true,
+  "openStatus": "Open Now",
+  "idealTime": "6 AM – 9 AM",
+  "website": "",
+  "phone": "+91 98765 41017",
+  "recommendedScore": 86,
+  "highlights": [
+   "Marble Architecture",
+   "City Views",
+   "Free Entry",
+   "Peaceful"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80"
+  ],
+  "aiRecommendation": "LocAI recommends Birla Mandir for peaceful visits & city views — strong ratings and a convenient location.",
+  "reviewSummary": {
+   "summaryText": "Visitors rate Birla Mandir highly overall. Most praise focuses on marble architecture.",
+   "pros": [
+    "Marble Architecture",
+    "City Views",
+    "Free Entry"
+   ],
+   "cons": [
+    "Can get busy at peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 1701,
+    "name": "Local Guide",
+    "avatar": "",
+    "rating": 5,
+    "date": "1 week ago",
+    "text": "Good experience at Birla Mandir. Would recommend for peaceful visits & city views.",
+    "helpfulCount": 4
+   }
+  ],
+  "id": 17,
+  "name": "Birla Mandir",
+  "category": "Temple",
+  "rating": 4.8,
+  "distance": 3.6,
+  "location": "Naubat Pahad, Hyderabad",
+  "budget": "₹0–₹50",
+  "aiTag": "Great ambience",
+  "bestFor": "Peaceful Visits & City Views",
+  "description": "White marble temple on a hill with panoramic views over Hussain Sagar and the city.",
+  "latitude": 17.4062,
+  "longitude": 78.4691,
+  "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80",
+  "hours": "7:00 AM – 12:00 PM, 3:00 PM – 9:00 PM",
+  "priceRange": "₹",
+  "openingHours": {
+   "Monday": "7:00 AM – 12:00 PM, 3:00 PM – 9:00 PM",
+   "Tuesday": "7:00 AM – 12:00 PM, 3:00 PM – 9:00 PM",
+   "Wednesday": "7:00 AM – 12:00 PM, 3:00 PM – 9:00 PM",
+   "Thursday": "7:00 AM – 12:00 PM, 3:00 PM – 9:00 PM",
+   "Friday": "7:00 AM – 12:00 PM, 3:00 PM – 9:00 PM",
+   "Saturday": "7:00 AM – 12:00 PM, 3:00 PM – 9:00 PM",
+   "Sunday": "7:00 AM – 12:00 PM, 3:00 PM – 9:00 PM"
+  },
+  "address": "Naubat Pahad, Hyderabad, Telangana"
+ },
+ {
+  "reviewCount": 410,
+  "priceValue": 1,
+  "isOpen": true,
+  "openStatus": "Open Now",
+  "idealTime": "Any time",
+  "website": "",
+  "phone": "+91 98765 41018",
+  "recommendedScore": 72,
+  "highlights": [
+   "Free Air",
+   "Restrooms",
+   "UPI Accepted",
+   "Open 24 Hours"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80"
+  ],
+  "aiRecommendation": "LocAI recommends Indian Oil Fuel Station for fuel, air & restrooms — strong ratings and a convenient location.",
+  "reviewSummary": {
+   "summaryText": "Visitors rate Indian Oil Fuel Station highly overall. Most praise focuses on free air.",
+   "pros": [
+    "Free Air",
+    "Restrooms",
+    "UPI Accepted"
+   ],
+   "cons": [
+    "Can get busy at peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 1801,
+    "name": "Local Guide",
+    "avatar": "",
+    "rating": 4,
+    "date": "1 week ago",
+    "text": "Good experience at Indian Oil Fuel Station. Would recommend for fuel, air & restrooms.",
+    "helpfulCount": 4
+   }
+  ],
+  "id": 18,
+  "name": "Indian Oil Fuel Station",
+  "category": "Petrol Pump",
+  "rating": 4,
+  "distance": 0.6,
+  "location": "Road No. 12, Banjara Hills",
+  "budget": "₹100–₹2000",
+  "aiTag": "Budget friendly",
+  "bestFor": "Fuel, Air & Restrooms",
+  "description": "Fuel station with free air, clean restrooms and a small convenience store.",
+  "latitude": 17.4147,
+  "longitude": 78.4412,
+  "image": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80",
+  "hours": "Open 24 Hours",
+  "priceRange": "₹",
+  "openingHours": {
+   "Monday": "Open 24 Hours",
+   "Tuesday": "Open 24 Hours",
+   "Wednesday": "Open 24 Hours",
+   "Thursday": "Open 24 Hours",
+   "Friday": "Open 24 Hours",
+   "Saturday": "Open 24 Hours",
+   "Sunday": "Open 24 Hours"
+  },
+  "address": "Road No. 12, Banjara Hills, Telangana"
+ },
+ {
+  "reviewCount": 120,
+  "priceValue": 1,
+  "isOpen": true,
+  "openStatus": "Open Now",
+  "idealTime": "Any time",
+  "website": "",
+  "phone": "+91 98765 41019",
+  "recommendedScore": 70,
+  "highlights": [
+   "24x7",
+   "Cash Deposit",
+   "Security Guard",
+   "Air Conditioned"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80"
+  ],
+  "aiRecommendation": "LocAI recommends SBI ATM — Banjara Hills for cash withdrawal — strong ratings and a convenient location.",
+  "reviewSummary": {
+   "summaryText": "Visitors rate SBI ATM — Banjara Hills highly overall. Most praise focuses on 24x7.",
+   "pros": [
+    "24x7",
+    "Cash Deposit",
+    "Security Guard"
+   ],
+   "cons": [
+    "Can get busy at peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 1901,
+    "name": "Local Guide",
+    "avatar": "",
+    "rating": 4,
+    "date": "1 week ago",
+    "text": "Good experience at SBI ATM — Banjara Hills. Would recommend for cash withdrawal.",
+    "helpfulCount": 4
+   }
+  ],
+  "id": 19,
+  "name": "SBI ATM — Banjara Hills",
+  "category": "ATM",
+  "rating": 3.9,
+  "distance": 0.4,
+  "location": "Banjara Hills, Hyderabad",
+  "budget": "₹0–₹0",
+  "aiTag": "Budget friendly",
+  "bestFor": "Cash Withdrawal",
+  "description": "Air-conditioned ATM kiosk with cash deposit machine and a security guard.",
+  "latitude": 17.4152,
+  "longitude": 78.4349,
+  "image": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=800&q=80",
+  "hours": "Open 24 Hours",
+  "priceRange": "₹",
+  "openingHours": {
+   "Monday": "Open 24 Hours",
+   "Tuesday": "Open 24 Hours",
+   "Wednesday": "Open 24 Hours",
+   "Thursday": "Open 24 Hours",
+   "Friday": "Open 24 Hours",
+   "Saturday": "Open 24 Hours",
+   "Sunday": "Open 24 Hours"
+  },
+  "address": "Banjara Hills, Hyderabad, Telangana"
+ },
+ {
+  "reviewCount": 1180,
+  "priceValue": 2,
+  "isOpen": true,
+  "openStatus": "Open Now",
+  "idealTime": "Check-in 2 PM",
+  "website": "",
+  "phone": "+91 98765 41020",
+  "recommendedScore": 77,
+  "highlights": [
+   "Breakfast Included",
+   "Airport Shuttle",
+   "Free Wi-Fi",
+   "Lake View"
+  ],
+  "images": [
+   "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80"
+  ],
+  "aiRecommendation": "LocAI recommends Lakeview Boutique Hotel for business & short stays — strong ratings and a convenient location.",
+  "reviewSummary": {
+   "summaryText": "Visitors rate Lakeview Boutique Hotel highly overall. Most praise focuses on breakfast included.",
+   "pros": [
+    "Breakfast Included",
+    "Airport Shuttle",
+    "Free Wi-Fi"
+   ],
+   "cons": [
+    "Can get busy at peak hours"
+   ]
+  },
+  "reviews": [
+   {
+    "id": 2001,
+    "name": "Local Guide",
+    "avatar": "",
+    "rating": 4,
+    "date": "1 week ago",
+    "text": "Good experience at Lakeview Boutique Hotel. Would recommend for business & short stays.",
+    "helpfulCount": 4
+   }
+  ],
+  "id": 20,
+  "name": "Lakeview Boutique Hotel",
+  "category": "Hotel",
+  "rating": 4.3,
+  "distance": 2.4,
+  "location": "Begumpet, Hyderabad",
+  "budget": "₹2500–₹4500",
+  "aiTag": "Budget friendly",
+  "bestFor": "Business & Short Stays",
+  "description": "Comfortable boutique hotel with lake-facing rooms, breakfast included and airport shuttle.",
+  "latitude": 17.4399,
+  "longitude": 78.4983,
+  "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80",
+  "hours": "Open 24 Hours",
+  "priceRange": "₹₹",
+  "openingHours": {
+   "Monday": "Open 24 Hours",
+   "Tuesday": "Open 24 Hours",
+   "Wednesday": "Open 24 Hours",
+   "Thursday": "Open 24 Hours",
+   "Friday": "Open 24 Hours",
+   "Saturday": "Open 24 Hours",
+   "Sunday": "Open 24 Hours"
+  },
+  "address": "Begumpet, Hyderabad, Telangana"
+ }
+]

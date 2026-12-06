@@ -1,10 +1,11 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
 import { ArrowLeft, Heart, Share2, Sparkles, MapPin, ChevronDown, ChevronUp, MessageSquarePlus } from 'lucide-react';
-import { PLACES } from '../data/places';
 import Toast from '../components/ui/Toast';
 import Button from '../components/ui/Button';
 import PlaceCard from '../components/common/PlaceCard';
+import { useAppStore } from '../context/AppStore';
+import { api } from '../api/client';
 
 import PlaceGallery from '../components/place/PlaceGallery';
 import PlaceHeader from '../components/place/PlaceHeader';
@@ -23,20 +24,34 @@ export const PlaceDetails = () => {
   const { id } = useParams();
   const navigate = useNavigate();
 
+  const { places: allPlaces, placesLoading, user, isSaved: checkSaved, toggleSaved } = useAppStore();
   const placeId = parseInt(id, 10);
-  const place = useMemo(() => PLACES.find((p) => p.id === placeId), [placeId]);
+  const place = useMemo(() => allPlaces.find((p) => p.id === placeId), [placeId, allPlaces]);
 
-  const [isSaved, setIsSaved] = useState(false);
+  const isSaved = checkSaved(placeId);
   const [isAboutExpanded, setIsAboutExpanded] = useState(false);
   const [activeStarFilter, setActiveStarFilter] = useState('all');
   const [isReviewModalOpen, setIsReviewModalOpen] = useState(false);
-  const [reviewsList, setReviewsList] = useState(place?.reviews || []);
+  const [reviewsList, setReviewsList] = useState([]);
+
+  useEffect(() => {
+    let cancelled = false;
+    api.get(`/places/${placeId}`)
+      .then((d) => { if (!cancelled) setReviewsList(d.place.reviews || []); })
+      .catch(() => { if (!cancelled) setReviewsList(place?.reviews || []); });
+    return () => { cancelled = true; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [placeId]);
 
   const [toastState, setToastState] = useState({ isVisible: false, message: '', type: 'info' });
 
   const showToast = (message, type = 'info') => {
     setToastState({ isVisible: true, message, type });
   };
+
+  if (!place && placesLoading) {
+    return <div className="py-24 text-center text-sm text-slate-500">Loading place…</div>;
+  }
 
   // If place does not exist in dataset -> Render 404 Not Found Card
   if (!place) {
@@ -82,9 +97,18 @@ export const PlaceDetails = () => {
     }
   };
 
-  const handleAddReview = (newReview) => {
-    setReviewsList((prev) => [newReview, ...prev]);
-    showToast('Thanks for sharing your experience!', 'success');
+  const handleAddReview = async ({ rating, text }) => {
+    if (!user) {
+      navigate(`/login?next=${encodeURIComponent(`/places/${placeId}`)}`);
+      return;
+    }
+    try {
+      const { review } = await api.post(`/places/${placeId}/reviews`, { rating, text });
+      setReviewsList((prev) => [review, ...prev]);
+      showToast('Thanks for sharing your experience!', 'success');
+    } catch (err) {
+      showToast(err.message || 'Could not post your review.', 'error');
+    }
   };
 
   // Filter reviews
@@ -94,7 +118,7 @@ export const PlaceDetails = () => {
   });
 
   // Nearby places (excluding current)
-  const nearbyPlaces = PLACES.filter((p) => p.id !== place.id).slice(0, 3);
+  const nearbyPlaces = allPlaces.filter((p) => p.id !== place.id).slice(0, 3);
 
   return (
     <div className="space-y-8 py-2 max-w-5xl mx-auto">
@@ -118,7 +142,7 @@ export const PlaceDetails = () => {
         <div className="flex items-center gap-2">
           <button
             onClick={() => {
-              setIsSaved(!isSaved);
+              toggleSaved(placeId);
               showToast(isSaved ? 'Removed from saved' : 'Saved to your collection!');
             }}
             className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition-colors cursor-pointer ${

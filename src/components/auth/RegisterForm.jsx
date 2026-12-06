@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
+import { useAppStore } from '../../context/AppStore';
 import { User, Mail, ArrowRight } from 'lucide-react';
 import Input from '../ui/Input';
 import Button from '../ui/Button';
@@ -19,6 +20,7 @@ export const RegisterForm = () => {
   const [toastState, setToastState] = useState({ isVisible: false, message: '', type: 'info' });
 
   const navigate = useNavigate();
+  const { register } = useAppStore();
 
   const showToast = (message, type = 'info') => {
     setToastState({ isVisible: true, message, type });
@@ -38,9 +40,9 @@ export const RegisterForm = () => {
     }
 
     if (!password) {
-      newErrors.password = 'Password must be at least 6 characters.';
-    } else if (password.length < 6) {
-      newErrors.password = 'Password must be at least 6 characters.';
+      newErrors.password = 'Password must be at least 8 characters.';
+    } else if (password.length < 8) {
+      newErrors.password = 'Password must be at least 8 characters.';
     }
 
     if (!confirmPassword) {
@@ -63,14 +65,13 @@ export const RegisterForm = () => {
 
     setIsSubmitting(true);
 
-    // Demo Registration behavior (No API, No real credentials stored)
-    setTimeout(() => {
-      setIsSubmitting(false);
-      showToast('Account created successfully!', 'success');
-      setTimeout(() => {
-        navigate('/dashboard');
-      }, 1000);
-    }, 800);
+    register(fullName.trim(), email.trim().toLowerCase(), password)
+      .then(() => {
+        showToast('Account created successfully!', 'success');
+        setTimeout(() => navigate('/dashboard'), 500);
+      })
+      .catch((err) => showToast(err.message || 'Could not create account.', 'error'))
+      .finally(() => setIsSubmitting(false));
   };
 
   const handleSocialClick = (provider) => {

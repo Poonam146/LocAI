@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { useAppStore } from '../../context/AppStore';
 import { Mail, ArrowRight } from 'lucide-react';
 import Input from '../ui/Input';
 import Button from '../ui/Button';
@@ -17,6 +18,8 @@ export const LoginForm = () => {
   const [toastState, setToastState] = useState({ isVisible: false, message: '', type: 'info' });
 
   const navigate = useNavigate();
+  const [params] = useSearchParams();
+  const { login } = useAppStore();
 
   const showToast = (message, type = 'info') => {
     setToastState({ isVisible: true, message, type });
@@ -46,14 +49,14 @@ export const LoginForm = () => {
 
     setIsSubmitting(true);
 
-    // Demo Authentication behavior (No API, No real credentials stored)
-    setTimeout(() => {
-      setIsSubmitting(false);
-      showToast('Demo login successful!', 'success');
-      setTimeout(() => {
-        navigate('/dashboard');
-      }, 1000);
-    }, 800);
+    login(email.trim().toLowerCase(), password)
+      .then(() => {
+        showToast('Signed in!', 'success');
+        const next = params.get('next');
+        setTimeout(() => navigate(next && next.startsWith('/') ? next : '/dashboard'), 500);
+      })
+      .catch((err) => showToast(err.message || 'Could not sign in.', 'error'))
+      .finally(() => setIsSubmitting(false));
   };
 
   const handleForgotPassword = (e) => {

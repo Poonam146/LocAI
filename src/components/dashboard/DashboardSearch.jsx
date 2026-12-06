@@ -17,7 +17,7 @@ export const DashboardSearch = ({ onToast }) => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    navigate('/explore');
+    navigate(searchQuery.trim() ? `/explore?q=${encodeURIComponent(searchQuery.trim())}` : '/explore');
   };
 
   const handleMicClick = () => {

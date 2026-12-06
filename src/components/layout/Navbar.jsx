@@ -12,11 +12,12 @@ import {
 } from 'lucide-react';
 import { cn } from '../../utils/cn';
 import Avatar from '../ui/Avatar';
-import { MOCK_USER } from '../../data/mockData';
+import { useAppStore } from '../../context/AppStore';
 
 export const Navbar = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const navigate = useNavigate();
+  const { user } = useAppStore();
 
   const navItems = [
     { label: 'Home', path: '/' },
@@ -94,18 +95,27 @@ export const Navbar = () => {
 
             <div className="h-4 w-px bg-slate-200 my-auto" />
 
-            {/* User Profile Avatar */}
-            <button
-              onClick={() => navigate('/profile')}
-              className="flex items-center gap-2 p-1 rounded-full hover:bg-slate-100 transition-colors outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
-              aria-label="User Profile"
-              title={`Logged in as ${MOCK_USER.name} (${MOCK_USER.email})`}
-            >
-              <Avatar name={MOCK_USER.name} size="sm" status="online" />
-              <span className="text-xs font-semibold text-slate-700 pr-1 hidden lg:inline">
-                {MOCK_USER.name}
-              </span>
-            </button>
+            {/* User Profile Avatar / Login */}
+            {user ? (
+              <button
+                onClick={() => navigate('/profile')}
+                className="flex items-center gap-2 p-1 rounded-full hover:bg-slate-100 transition-colors outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+                aria-label="User Profile"
+                title={`Logged in as ${user.name} (${user.email})`}
+              >
+                <Avatar name={user.name} size="sm" status="online" />
+                <span className="text-xs font-semibold text-slate-700 pr-1 hidden lg:inline">
+                  {user.name}
+                </span>
+              </button>
+            ) : (
+              <button
+                onClick={() => navigate('/login')}
+                className="px-3.5 py-2 rounded-lg text-xs font-semibold border border-slate-200 text-slate-700 hover:bg-slate-50"
+              >
+                Log in
+              </button>
+            )}
           </div>
 
           {/* MOBILE: Hamburger Button */}
@@ -175,7 +185,7 @@ export const Navbar = () => {
 
             {/* User Profile Mobile Link */}
             <NavLink
-              to="/profile"
+              to={user ? '/profile' : '/login'}
               onClick={closeMobileMenu}
               className={({ isActive }) =>
                 cn(
@@ -186,12 +196,12 @@ export const Navbar = () => {
                 )
               }
             >
-              <Avatar name={MOCK_USER.name} size="sm" />
+              <Avatar name={user?.name || 'Guest'} size="sm" />
               <div className="flex flex-col">
                 <span className="text-sm font-medium text-slate-800 leading-tight">
-                  {MOCK_USER.name}
+                  {user?.name || 'Log in'}
                 </span>
-                <span className="text-[11px] text-slate-400">{MOCK_USER.email}</span>
+                <span className="text-[11px] text-slate-400">{user?.email || 'Sign in to save places'}</span>
               </div>
             </NavLink>
           </div>

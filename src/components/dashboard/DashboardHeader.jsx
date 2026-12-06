@@ -1,8 +1,9 @@
 import React from 'react';
-import { MOCK_USER } from '../../data/mockData';
+import { useAppStore } from '../../context/AppStore';
 import LocationSelector from './LocationSelector';
 
 export const DashboardHeader = ({ selectedLocation, onLocationChange, onToast }) => {
+  const { user } = useAppStore();
   const getGreeting = () => {
     const hour = new Date().getHours();
     if (hour >= 5 && hour < 12) return 'Good morning';
@@ -15,7 +16,7 @@ export const DashboardHeader = ({ selectedLocation, onLocationChange, onToast })
     <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 py-2 border-b border-slate-200/60 pb-6">
       <div className="space-y-1">
         <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-          {getGreeting()}, {MOCK_USER.name} 👋
+          {getGreeting()}, {user?.name?.split(' ')[0]} 👋
         </h1>
         <p className="text-sm text-slate-500 font-medium">
           What would you like to explore today?
