@@ -1,6 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
-import { ArrowLeft, Heart, Share2, Sparkles, MapPin, ChevronDown, ChevronUp, MessageSquarePlus } from 'lucide-react';
+import { ArrowLeft, Heart, Share2, MapPin, ChevronDown, ChevronUp, MessageSquarePlus } from 'lucide-react';
 import { PLACES } from '../data/places';
 import Toast from '../components/ui/Toast';
 import Button from '../components/ui/Button';
@@ -41,18 +41,18 @@ export const PlaceDetails = () => {
   // If place does not exist in dataset -> Render 404 Not Found Card
   if (!place) {
     return (
-      <div className="max-w-xl mx-auto py-16 text-center space-y-6">
-        <div className="w-16 h-16 rounded-full bg-slate-100 flex items-center justify-center mx-auto text-slate-400">
-          <MapPin className="w-8 h-8" />
+      <div className="max-w-xl mx-auto py-16 text-center space-y-6 text-slate-100">
+        <div className="w-16 h-16 rounded-full bg-slate-900 border border-slate-800 flex items-center justify-center mx-auto text-slate-400">
+          <MapPin className="w-8 h-8 text-indigo-400" />
         </div>
         <div className="space-y-2">
-          <h1 className="text-2xl font-extrabold text-slate-900">Place not found</h1>
-          <p className="text-sm text-slate-500 max-w-md mx-auto">
+          <h1 className="text-2xl font-extrabold text-white">Place not found</h1>
+          <p className="text-sm text-slate-400 max-w-md mx-auto">
             The place you're looking for doesn't exist or may have been removed from the portal.
           </p>
         </div>
         <div className="flex items-center justify-center gap-3 pt-2">
-          <Button variant="outline" size="md" onClick={() => navigate('/explore')}>
+          <Button variant="outline" size="md" onClick={() => navigate('/explore')} className="border-slate-700">
             Back to Explore
           </Button>
           <Button variant="primary" size="md" onClick={() => navigate('/')}>
@@ -72,7 +72,6 @@ export const PlaceDetails = () => {
           url: window.location.href,
         });
       } catch (err) {
-        // Fallback to clipboard
         navigator.clipboard?.writeText(window.location.href);
         showToast('Link copied to clipboard!');
       }
@@ -87,17 +86,15 @@ export const PlaceDetails = () => {
     showToast('Thanks for sharing your experience!', 'success');
   };
 
-  // Filter reviews
   const filteredReviews = reviewsList.filter((r) => {
     if (activeStarFilter === 'all') return true;
     return r.rating === activeStarFilter;
   });
 
-  // Nearby places (excluding current)
   const nearbyPlaces = PLACES.filter((p) => p.id !== place.id).slice(0, 3);
 
   return (
-    <div className="space-y-8 py-2 max-w-5xl mx-auto">
+    <div className="space-y-8 py-2 max-w-5xl mx-auto text-slate-100">
       <Toast
         isVisible={toastState.isVisible}
         message={toastState.message}
@@ -106,10 +103,10 @@ export const PlaceDetails = () => {
       />
 
       {/* Top Navigation & Action Header */}
-      <div className="flex items-center justify-between border-b border-slate-200/80 pb-4">
+      <div className="flex items-center justify-between border-b border-slate-800 pb-4">
         <Link
           to="/explore"
-          className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-indigo-600 transition-colors"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-300 hover:text-indigo-400 transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>Back to Explore</span>
@@ -123,8 +120,8 @@ export const PlaceDetails = () => {
             }}
             className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition-colors cursor-pointer ${
               isSaved
-                ? 'bg-rose-50 text-rose-600 border-rose-200'
-                : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
+                ? 'bg-rose-600/20 text-rose-300 border-rose-500/40'
+                : 'bg-slate-900 text-slate-300 border-slate-800 hover:bg-slate-800'
             }`}
           >
             <Heart className={`w-3.5 h-3.5 ${isSaved ? 'fill-rose-500 text-rose-500' : ''}`} />
@@ -133,7 +130,7 @@ export const PlaceDetails = () => {
 
           <button
             onClick={handleShare}
-            className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 transition-colors cursor-pointer"
+            className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-900 text-slate-300 border border-slate-800 hover:bg-slate-800 transition-colors cursor-pointer"
           >
             <Share2 className="w-3.5 h-3.5" />
             <span>Share</span>
@@ -157,11 +154,11 @@ export const PlaceDetails = () => {
       <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
         <div className="md:col-span-7 space-y-6">
           {/* About Section */}
-          <div className="space-y-2 bg-white border border-slate-200/80 rounded-2xl p-5 shadow-xs">
-            <h3 className="text-sm font-bold text-slate-900 tracking-tight">
+          <div className="space-y-2 bg-slate-900/90 border border-slate-800 rounded-2xl p-5 shadow-xs">
+            <h3 className="text-sm font-bold text-slate-100 tracking-tight">
               About this place
             </h3>
-            <p className="text-xs text-slate-600 leading-relaxed">
+            <p className="text-xs text-slate-300 leading-relaxed">
               {isAboutExpanded
                 ? place.description
                 : `${place.description.slice(0, 160)}...`}
@@ -169,7 +166,7 @@ export const PlaceDetails = () => {
             {place.description.length > 160 && (
               <button
                 onClick={() => setIsAboutExpanded(!isAboutExpanded)}
-                className="inline-flex items-center gap-1 text-xs font-bold text-indigo-600 hover:text-indigo-700 transition-colors pt-1 cursor-pointer"
+                className="inline-flex items-center gap-1 text-xs font-bold text-indigo-400 hover:text-indigo-300 transition-colors pt-1 cursor-pointer"
               >
                 <span>{isAboutExpanded ? 'Show less' : 'Read more'}</span>
                 {isAboutExpanded ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
@@ -191,13 +188,13 @@ export const PlaceDetails = () => {
       </div>
 
       {/* 6. Reviews & Rating Section */}
-      <div className="space-y-6 pt-4 border-t border-slate-200/80">
+      <div className="space-y-6 pt-4 border-t border-slate-800">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <h2 className="text-xl font-extrabold text-slate-900 tracking-tight">
+            <h2 className="text-xl font-extrabold text-slate-100 tracking-tight">
               Community Reviews & Ratings
             </h2>
-            <p className="text-xs text-slate-500 mt-0.5">
+            <p className="text-xs text-slate-400 mt-0.5">
               Real visitor feedback and AI sentiment highlights.
             </p>
           </div>
@@ -207,7 +204,7 @@ export const PlaceDetails = () => {
             size="sm"
             leftIcon={MessageSquarePlus}
             onClick={() => setIsReviewModalOpen(true)}
-            className="bg-indigo-600 hover:bg-indigo-700 self-start sm:self-auto font-semibold"
+            className="bg-indigo-600 hover:bg-indigo-500 self-start sm:self-auto font-semibold"
           >
             Write a Review
           </Button>
@@ -227,7 +224,7 @@ export const PlaceDetails = () => {
         <div className="space-y-4 pt-2">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <ReviewFilters activeFilter={activeStarFilter} onFilterChange={setActiveStarFilter} />
-            <span className="text-xs text-slate-500 font-medium">
+            <span className="text-xs text-slate-400 font-medium">
               Showing {filteredReviews.length} reviews
             </span>
           </div>
@@ -241,12 +238,12 @@ export const PlaceDetails = () => {
       </div>
 
       {/* 7. Nearby Places Recommendations */}
-      <div className="space-y-4 pt-6 border-t border-slate-200/80">
+      <div className="space-y-4 pt-6 border-t border-slate-800">
         <div>
-          <h2 className="text-lg font-bold text-slate-900 tracking-tight">
+          <h2 className="text-lg font-bold text-slate-100 tracking-tight">
             Nearby Places
           </h2>
-          <p className="text-xs text-slate-500">
+          <p className="text-xs text-slate-400">
             Explore more top rated spots around {place.location}.
           </p>
         </div>

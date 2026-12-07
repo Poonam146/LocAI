@@ -1,5 +1,5 @@
 import React from 'react';
-import { RotateCcw, Filter, Check } from 'lucide-react';
+import { RotateCcw, Filter } from 'lucide-react';
 import { cn } from '../../utils/cn';
 import Button from '../ui/Button';
 
@@ -71,16 +71,16 @@ export const FilterSidebar = ({
   };
 
   return (
-    <div className={cn('bg-white border border-slate-200/80 rounded-2xl p-5 space-y-6 shadow-xs', className)}>
+    <div className={cn('bg-slate-900/90 border border-slate-800 rounded-2xl p-5 space-y-6 shadow-xs text-slate-100', className)}>
       {/* Header */}
-      <div className="flex items-center justify-between border-b border-slate-100 pb-3">
-        <h3 className="text-sm font-extrabold text-slate-900 flex items-center gap-2">
-          <Filter className="w-4 h-4 text-indigo-600" />
+      <div className="flex items-center justify-between border-b border-slate-800 pb-3">
+        <h3 className="text-sm font-extrabold text-slate-100 flex items-center gap-2">
+          <Filter className="w-4 h-4 text-indigo-400" />
           Filter Places
         </h3>
         <button
           onClick={onClear}
-          className="text-xs font-semibold text-slate-500 hover:text-indigo-600 flex items-center gap-1 transition-colors"
+          className="text-xs font-semibold text-slate-400 hover:text-indigo-400 flex items-center gap-1 transition-colors cursor-pointer"
         >
           <RotateCcw className="w-3 h-3" /> Clear All
         </button>
@@ -88,17 +88,17 @@ export const FilterSidebar = ({
 
       {/* 1. Categories Filter */}
       <div className="space-y-2.5">
-        <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700">Category</h4>
+        <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300">Category</h4>
         <div className="space-y-1.5 max-h-48 overflow-y-auto pr-1">
           {categories.map((cat) => {
             const isChecked = (filters.categories || []).includes(cat);
             return (
-              <label key={cat} className="flex items-center gap-2.5 text-xs text-slate-700 font-medium cursor-pointer hover:text-slate-900 select-none">
+              <label key={cat} className="flex items-center gap-2.5 text-xs text-slate-300 font-medium cursor-pointer hover:text-white select-none">
                 <input
                   type="checkbox"
                   checked={isChecked}
                   onChange={() => handleCategoryToggle(cat)}
-                  className="w-4 h-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500 transition-colors"
+                  className="w-4 h-4 rounded border-slate-700 bg-slate-950 text-indigo-600 focus:ring-indigo-500 transition-colors"
                 />
                 <span>{cat}</span>
               </label>
@@ -109,7 +109,7 @@ export const FilterSidebar = ({
 
       {/* 2. Rating Filter */}
       <div className="space-y-2">
-        <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700">Minimum Rating</h4>
+        <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300">Minimum Rating</h4>
         <div className="flex gap-2">
           {ratingOptions.map((opt) => {
             const isSelected = filters.minRating === opt.value;
@@ -120,8 +120,8 @@ export const FilterSidebar = ({
                 className={cn(
                   'flex-1 py-1.5 rounded-lg text-xs font-semibold border transition-colors cursor-pointer',
                   isSelected
-                    ? 'bg-indigo-600 text-white border-indigo-600 shadow-xs'
-                    : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
+                    ? 'bg-indigo-600 text-white border-indigo-500 shadow-xs'
+                    : 'bg-slate-950 text-slate-300 border-slate-800 hover:bg-slate-800 hover:text-white'
                 )}
               >
                 ★ {opt.label}
@@ -133,7 +133,7 @@ export const FilterSidebar = ({
 
       {/* 3. Price Filter */}
       <div className="space-y-2">
-        <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700">Price Range</h4>
+        <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300">Price Range</h4>
         <div className="flex gap-2">
           {priceOptions.map((p) => {
             const isSelected = (filters.prices || []).includes(p);
@@ -144,8 +144,8 @@ export const FilterSidebar = ({
                 className={cn(
                   'flex-1 py-1.5 rounded-lg text-xs font-semibold border transition-colors cursor-pointer',
                   isSelected
-                    ? 'bg-indigo-600 text-white border-indigo-600 shadow-xs'
-                    : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
+                    ? 'bg-indigo-600 text-white border-indigo-500 shadow-xs'
+                    : 'bg-slate-950 text-slate-300 border-slate-800 hover:bg-slate-800 hover:text-white'
                 )}
               >
                 {p}
@@ -157,7 +157,7 @@ export const FilterSidebar = ({
 
       {/* 4. Distance Filter */}
       <div className="space-y-2">
-        <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700">Distance Radius</h4>
+        <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300">Distance Radius</h4>
         <div className="grid grid-cols-2 gap-2">
           {distanceOptions.map((dist) => {
             const isSelected = filters.maxDistance === dist.value;
@@ -168,8 +168,8 @@ export const FilterSidebar = ({
                 className={cn(
                   'py-1.5 px-2 rounded-lg text-xs font-semibold border transition-colors cursor-pointer text-center',
                   isSelected
-                    ? 'bg-indigo-600 text-white border-indigo-600 shadow-xs'
-                    : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
+                    ? 'bg-indigo-600 text-white border-indigo-500 shadow-xs'
+                    : 'bg-slate-950 text-slate-300 border-slate-800 hover:bg-slate-800 hover:text-white'
                 )}
               >
                 {dist.label}
@@ -181,12 +181,12 @@ export const FilterSidebar = ({
 
       {/* 5. Open Now Filter */}
       <div className="pt-1">
-        <label className="flex items-center gap-2 text-xs text-slate-800 font-semibold cursor-pointer select-none">
+        <label className="flex items-center gap-2 text-xs text-slate-200 font-semibold cursor-pointer select-none">
           <input
             type="checkbox"
             checked={!!filters.openOnly}
             onChange={(e) => setFilters({ ...filters, openOnly: e.target.checked })}
-            className="w-4 h-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500 transition-colors"
+            className="w-4 h-4 rounded border-slate-700 bg-slate-950 text-indigo-600 focus:ring-indigo-500 transition-colors"
           />
           <span>Open Now Only</span>
         </label>
@@ -194,17 +194,17 @@ export const FilterSidebar = ({
 
       {/* 6. AI Tags Filter */}
       <div className="space-y-2">
-        <h4 className="text-xs font-bold uppercase tracking-wider text-slate-700">AI Experience Tags</h4>
+        <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300">AI Experience Tags</h4>
         <div className="space-y-1.5">
           {aiTags.map((tag) => {
             const isChecked = (filters.aiTags || []).includes(tag);
             return (
-              <label key={tag} className="flex items-center gap-2 text-xs text-slate-700 font-medium cursor-pointer hover:text-slate-900 select-none">
+              <label key={tag} className="flex items-center gap-2 text-xs text-slate-300 font-medium cursor-pointer hover:text-white select-none">
                 <input
                   type="checkbox"
                   checked={isChecked}
                   onChange={() => handleAiTagToggle(tag)}
-                  className="w-4 h-4 rounded border-slate-300 text-indigo-600 focus:ring-indigo-500 transition-colors"
+                  className="w-4 h-4 rounded border-slate-700 bg-slate-950 text-indigo-600 focus:ring-indigo-500 transition-colors"
                 />
                 <span>✨ {tag}</span>
               </label>
@@ -218,7 +218,7 @@ export const FilterSidebar = ({
         variant="primary"
         size="md"
         onClick={onApply}
-        className="w-full font-bold bg-indigo-600 hover:bg-indigo-700"
+        className="w-full font-bold bg-indigo-600 hover:bg-indigo-500"
       >
         Apply Filters
       </Button>

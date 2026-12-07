@@ -5,7 +5,7 @@ export const Card = ({ children, className, hoverEffect = false, ...props }) => 
   return (
     <div
       className={cn(
-        'bg-white border border-slate-200/80 rounded-xl shadow-xs overflow-hidden',
+        'bg-slate-900/90 border border-slate-800 rounded-xl shadow-xs overflow-hidden text-slate-100 backdrop-blur-xs',
         hoverEffect && 'hover-card-rise cursor-pointer',
         className
       )}
@@ -26,7 +26,7 @@ export const CardHeader = ({ children, className, ...props }) => {
 
 export const CardTitle = ({ children, className, ...props }) => {
   return (
-    <h3 className={cn('text-lg font-semibold text-slate-900 tracking-tight', className)} {...props}>
+    <h3 className={cn('text-lg font-semibold text-slate-100 tracking-tight', className)} {...props}>
       {children}
     </h3>
   );
@@ -34,7 +34,7 @@ export const CardTitle = ({ children, className, ...props }) => {
 
 export const CardDescription = ({ children, className, ...props }) => {
   return (
-    <p className={cn('text-sm text-slate-500 mt-1', className)} {...props}>
+    <p className={cn('text-sm text-slate-400 mt-1', className)} {...props}>
       {children}
     </p>
   );
@@ -50,7 +50,7 @@ export const CardContent = ({ children, className, ...props }) => {
 
 export const CardFooter = ({ children, className, ...props }) => {
   return (
-    <div className={cn('p-5 pt-3 border-t border-slate-100 flex items-center justify-between bg-slate-50/50', className)} {...props}>
+    <div className={cn('p-5 pt-3 border-t border-slate-800 flex items-center justify-between bg-slate-950/40', className)} {...props}>
       {children}
     </div>
   );

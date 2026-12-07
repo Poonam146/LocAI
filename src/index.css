@@ -4,13 +4,17 @@
   html {
     scroll-behavior: smooth;
     font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+    background-color: #0b0f19;
+    color: #f8fafc;
   }
 
   body {
-    background-color: #f8fafc;
-    color: #0f172a;
+    background-color: #0b0f19;
+    color: #f8fafc;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+    overflow-x: hidden;
   }
 
   ::selection {
@@ -19,28 +23,119 @@
   }
 }
 
-/* Custom UI Utility classes */
+/* Dark Mode UI Utility classes */
 .glass-panel {
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(15, 23, 42, 0.85);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }
 
 .soft-shadow {
-  box-shadow: 0 10px 30px -10px rgba(79, 70, 229, 0.08), 0 4px 12px -2px rgba(15, 23, 42, 0.03);
+  box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.15), 0 4px 12px -2px rgba(0, 0, 0, 0.3);
 }
 
 .soft-card {
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
+  background-color: #0f172a;
+  border: 1px solid #1e293b;
   border-radius: 0.75rem;
 }
 
 .hover-card-rise {
-  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease;
 }
 
 .hover-card-rise:hover {
   transform: translateY(-2px);
-  box-shadow: 0 16px 32px -12px rgba(79, 70, 229, 0.12), 0 6px 16px -4px rgba(15, 23, 42, 0.04);
+  border-color: rgba(99, 102, 241, 0.4);
+  box-shadow: 0 16px 32px -12px rgba(99, 102, 241, 0.2), 0 6px 16px -4px rgba(0, 0, 0, 0.4);
+}
+
+/* Hide scrollbars for clean horizontal scrolling */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Light Mode Theme Overrides */
+html.light,
+html.light body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+html.light .glass-panel {
+  background: rgba(255, 255, 255, 0.88);
+}
+
+html.light .soft-card {
+  background-color: #ffffff;
+  border-color: #e2e8f0;
+}
+
+html.light .soft-shadow {
+  box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.12), 0 4px 12px -2px rgba(15, 23, 42, 0.06);
+}
+
+html.light .bg-\[\#0b0f19\] {
+  background-color: #f8fafc !important;
+}
+
+html.light .bg-slate-950,
+html.light .bg-slate-950\/90,
+html.light .bg-slate-950\/70,
+html.light .bg-slate-950\/60 {
+  background-color: rgba(255, 255, 255, 0.94) !important;
+}
+
+html.light .bg-slate-900,
+html.light .bg-slate-900\/90,
+html.light .bg-slate-900\/80 {
+  background-color: #ffffff !important;
+}
+
+html.light .bg-slate-800,
+html.light .bg-slate-800\/80,
+html.light .bg-slate-800\/90 {
+  background-color: #f1f5f9 !important;
+}
+
+html.light .border-slate-800,
+html.light .border-slate-800\/80,
+html.light .border-slate-700,
+html.light .border-slate-700\/80,
+html.light .border-slate-700\/70 {
+  border-color: #e2e8f0 !important;
+}
+
+html.light .text-slate-100,
+html.light .text-slate-200 {
+  color: #0f172a !important;
+}
+
+html.light .text-slate-300 {
+  color: #334155 !important;
+}
+
+html.light .text-slate-400 {
+  color: #64748b !important;
+}
+
+html.light .text-white {
+  color: #0f172a;
+}
+
+html.light [class*="bg-indigo-"] .text-white,
+html.light [class*="bg-indigo-"].text-white,
+html.light [class*="bg-purple-"] .text-white,
+html.light [class*="bg-purple-"].text-white,
+html.light [class*="bg-rose-"] .text-white,
+html.light [class*="bg-rose-"].text-white,
+html.light [class*="bg-emerald-"] .text-white,
+html.light [class*="bg-emerald-"].text-white,
+html.light [class*="bg-gradient-"] .text-white,
+html.light [class*="bg-gradient-"].text-white {
+  color: #ffffff;
 }

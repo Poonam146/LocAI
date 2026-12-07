@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Mail, ArrowRight } from 'lucide-react';
+import { Mail, ArrowRight, AlertCircle } from 'lucide-react';
 import Input from '../ui/Input';
 import Button from '../ui/Button';
 import PasswordInput from './PasswordInput';
 import SocialLogin from './SocialLogin';
 import Toast from '../ui/Toast';
+import { useAuth } from '../../context/AuthContext';
 
 export const LoginForm = () => {
   const [email, setEmail] = useState('');
@@ -17,6 +18,7 @@ export const LoginForm = () => {
   const [toastState, setToastState] = useState({ isVisible: false, message: '', type: 'info' });
 
   const navigate = useNavigate();
+  const { login, socialLogin } = useAuth();
 
   const showToast = (message, type = 'info') => {
     setToastState({ isVisible: true, message, type });
@@ -45,24 +47,38 @@ export const LoginForm = () => {
     if (!validateForm()) return;
 
     setIsSubmitting(true);
+    setErrors((prev) => ({ ...prev, form: undefined }));
 
-    // Demo Authentication behavior (No API, No real credentials stored)
     setTimeout(() => {
+      const result = login({ email, password, rememberMe });
       setIsSubmitting(false);
-      showToast('Demo login successful!', 'success');
+
+      if (!result.success) {
+        setErrors((prev) => ({ ...prev, form: result.error }));
+        showToast(result.error, 'error');
+        return;
+      }
+
+      showToast(`Welcome back, ${result.user.name}!`, 'success');
       setTimeout(() => {
         navigate('/dashboard');
-      }, 1000);
-    }, 800);
+      }, 600);
+    }, 350);
   };
 
   const handleForgotPassword = (e) => {
     e.preventDefault();
-    showToast('Password reset link coming soon.', 'info');
+    showToast('Demo account: poonam@example.com / password123', 'info');
   };
 
   const handleSocialClick = (provider) => {
-    showToast(`${provider} social login coming soon.`, 'info');
+    const result = socialLogin(provider);
+    if (result.success) {
+      showToast(`Signed in with ${provider}!`, 'success');
+      setTimeout(() => {
+        navigate('/dashboard');
+      }, 600);
+    }
   };
 
   return (
@@ -86,6 +102,12 @@ export const LoginForm = () => {
 
       {/* Form */}
       <form onSubmit={handleSubmit} className="space-y-4" noValidate>
+        {errors.form && (
+          <div className="flex items-start gap-2.5 p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-medium">
+            <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
+            <span>{errors.form}</span>
+          </div>
+        )}
         {/* Email Field */}
         <Input
           label="Email Address"

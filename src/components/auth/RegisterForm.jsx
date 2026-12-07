@@ -1,11 +1,12 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { User, Mail, ArrowRight } from 'lucide-react';
+import { User, Mail, ArrowRight, AlertCircle } from 'lucide-react';
 import Input from '../ui/Input';
 import Button from '../ui/Button';
 import PasswordInput from './PasswordInput';
 import SocialLogin from './SocialLogin';
 import Toast from '../ui/Toast';
+import { useAuth } from '../../context/AuthContext';
 
 export const RegisterForm = () => {
   const [fullName, setFullName] = useState('');
@@ -19,6 +20,7 @@ export const RegisterForm = () => {
   const [toastState, setToastState] = useState({ isVisible: false, message: '', type: 'info' });
 
   const navigate = useNavigate();
+  const { register, socialLogin } = useAuth();
 
   const showToast = (message, type = 'info') => {
     setToastState({ isVisible: true, message, type });
@@ -62,19 +64,37 @@ export const RegisterForm = () => {
     if (!validateForm()) return;
 
     setIsSubmitting(true);
+    setErrors((prev) => ({ ...prev, form: undefined }));
 
-    // Demo Registration behavior (No API, No real credentials stored)
     setTimeout(() => {
+      const result = register({ fullName, email, password });
       setIsSubmitting(false);
-      showToast('Account created successfully!', 'success');
+
+      if (!result.success) {
+        setErrors((prev) => ({
+          ...prev,
+          form: result.error,
+          email: result.error,
+        }));
+        showToast(result.error, 'error');
+        return;
+      }
+
+      showToast(`Account created! Welcome, ${result.user.name}!`, 'success');
       setTimeout(() => {
         navigate('/dashboard');
-      }, 1000);
-    }, 800);
+      }, 600);
+    }, 350);
   };
 
   const handleSocialClick = (provider) => {
-    showToast(`${provider} social registration coming soon.`, 'info');
+    const result = socialLogin(provider);
+    if (result.success) {
+      showToast(`Account created with ${provider}!`, 'success');
+      setTimeout(() => {
+        navigate('/dashboard');
+      }, 600);
+    }
   };
 
   return (
@@ -98,6 +118,12 @@ export const RegisterForm = () => {
 
       {/* Form */}
       <form onSubmit={handleSubmit} className="space-y-4" noValidate>
+        {errors.form && (
+          <div className="flex items-start gap-2.5 p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-medium">
+            <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
+            <span>{errors.form}</span>
+          </div>
+        )}
         {/* Full Name Field */}
         <Input
           label="Full Name"

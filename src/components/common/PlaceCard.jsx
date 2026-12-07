@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Star, MapPin, Heart, Sparkles, Clock, ArrowRight } from 'lucide-react';
+import { Star, MapPin, Heart, Sparkles, ArrowRight } from 'lucide-react';
 import { cn } from '../../utils/cn';
 import Badge from '../ui/Badge';
 import Button from '../ui/Button';
@@ -24,32 +24,32 @@ export const PlaceCard = ({ place, className }) => {
     <div
       onClick={handleNavigate}
       className={cn(
-        'group bg-white border border-slate-200/80 rounded-2xl overflow-hidden shadow-xs hover-card-rise cursor-pointer flex flex-col justify-between transition-all duration-200',
+        'group bg-slate-900/90 border border-slate-800 rounded-2xl overflow-hidden shadow-xs hover-card-rise cursor-pointer flex flex-col justify-between transition-all duration-200 text-slate-100',
         className
       )}
     >
       {/* Image Container */}
-      <div className="relative aspect-4/3 w-full bg-slate-100 overflow-hidden">
+      <div className="relative aspect-4/3 w-full bg-slate-950 overflow-hidden">
         <img
           src={place.image}
           alt={place.name}
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
           loading="lazy"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-black/20" />
+        <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-black/30" />
 
         {/* Top Badges Overlay */}
         <div className="absolute top-3 left-3 right-3 flex items-center justify-between">
-          <Badge variant="neutral" className="bg-white/90 backdrop-blur-xs text-slate-800 font-semibold shadow-xs">
+          <Badge variant="neutral" className="bg-slate-900/90 backdrop-blur-xs text-slate-200 font-semibold border-slate-700 shadow-xs">
             {place.category}
           </Badge>
           <button
             onClick={toggleSave}
             className={cn(
-              'p-2 rounded-full backdrop-blur-md transition-colors outline-none focus-visible:ring-2 focus-visible:ring-indigo-500',
+              'p-2 rounded-full backdrop-blur-md transition-colors outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 cursor-pointer',
               isSaved
-                ? 'bg-rose-500 text-white'
-                : 'bg-white/80 text-slate-700 hover:bg-white hover:text-rose-500'
+                ? 'bg-rose-600 text-white'
+                : 'bg-slate-900/80 text-slate-300 hover:bg-slate-900 hover:text-rose-400 border border-slate-700/60'
             )}
             aria-label={isSaved ? 'Remove from saved' : 'Save place'}
           >
@@ -59,11 +59,11 @@ export const PlaceCard = ({ place, className }) => {
 
         {/* Bottom Distance & Open Status Overlay */}
         <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs text-white/90">
-          <span className="flex items-center gap-1 font-medium bg-black/40 backdrop-blur-xs px-2 py-0.5 rounded-md">
-            <MapPin className="w-3 h-3 text-indigo-300" />
+          <span className="flex items-center gap-1 font-medium bg-slate-950/80 backdrop-blur-xs px-2.5 py-0.5 rounded-md border border-slate-800">
+            <MapPin className="w-3 h-3 text-indigo-400" />
             {place.location} • {place.distance} km
           </span>
-          <span className="font-semibold px-2 py-0.5 rounded-md bg-emerald-500/90 backdrop-blur-xs text-white">
+          <span className="font-semibold px-2 py-0.5 rounded-md bg-emerald-600/90 backdrop-blur-xs text-white">
             {place.openStatus}
           </span>
         </div>
@@ -74,37 +74,37 @@ export const PlaceCard = ({ place, className }) => {
         <div>
           {/* Title & Rating */}
           <div className="flex items-start justify-between gap-2">
-            <h3 className="text-base font-bold text-slate-900 group-hover:text-indigo-600 transition-colors line-clamp-1">
+            <h3 className="text-base font-bold text-slate-100 group-hover:text-indigo-400 transition-colors line-clamp-1">
               {place.name}
             </h3>
-            <div className="flex items-center gap-1 shrink-0 bg-amber-50 text-amber-800 px-2 py-0.5 rounded-md text-xs font-semibold border border-amber-200/60">
+            <div className="flex items-center gap-1 shrink-0 bg-amber-950/60 text-amber-300 px-2 py-0.5 rounded-md text-xs font-bold border border-amber-800/60">
               <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
               <span>{place.rating}</span>
-              <span className="text-[10px] text-amber-700">({place.reviewCount})</span>
+              <span className="text-[10px] text-amber-400/80 font-normal">({place.reviewCount})</span>
             </div>
           </div>
 
           {/* Description */}
-          <p className="text-xs text-slate-500 mt-2 line-clamp-2 leading-relaxed">
+          <p className="text-xs text-slate-400 mt-2 line-clamp-2 leading-relaxed">
             {place.description}
           </p>
         </div>
 
         {/* AI Tag & Footer Action */}
-        <div className="pt-2 border-t border-slate-100 flex items-center justify-between gap-2">
+        <div className="pt-2.5 border-t border-slate-800/80 flex items-center justify-between gap-2">
           {place.aiTag ? (
-            <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-indigo-700 bg-indigo-50 border border-indigo-100 px-2 py-1 rounded-lg">
-              <Sparkles className="w-3 h-3 text-indigo-500" />
+            <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-indigo-300 bg-indigo-500/15 border border-indigo-500/30 px-2 py-1 rounded-lg">
+              <Sparkles className="w-3 h-3 text-indigo-400" />
               <span className="truncate max-w-[150px]">{place.aiTag}</span>
             </span>
           ) : (
-            <span className="text-xs text-slate-400">{place.priceRange}</span>
+            <span className="text-xs text-slate-400 font-medium">{place.priceRange}</span>
           )}
 
           <Button
             variant="ghost"
             size="sm"
-            className="text-xs text-indigo-600 font-semibold hover:bg-indigo-50 group-hover:translate-x-0.5 transition-transform"
+            className="text-xs text-indigo-400 font-semibold hover:bg-slate-800 hover:text-indigo-300 group-hover:translate-x-0.5 transition-transform"
             rightIcon={ArrowRight}
           >
             View Details
