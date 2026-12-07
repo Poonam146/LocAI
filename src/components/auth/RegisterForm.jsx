@@ -1,11 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-<<<<<<< HEAD
 import { User, Mail, ArrowRight, AlertCircle } from 'lucide-react';
-=======
-import { useAppStore } from '../../context/AppStore';
-import { User, Mail, ArrowRight } from 'lucide-react';
->>>>>>> 4f302b9a59bd8d987badac1eeb3cb9650787f46e
 import Input from '../ui/Input';
 import Button from '../ui/Button';
 import PasswordInput from './PasswordInput';
@@ -25,11 +20,7 @@ export const RegisterForm = () => {
   const [toastState, setToastState] = useState({ isVisible: false, message: '', type: 'info' });
 
   const navigate = useNavigate();
-<<<<<<< HEAD
   const { register, socialLogin } = useAuth();
-=======
-  const { register } = useAppStore();
->>>>>>> 4f302b9a59bd8d987badac1eeb3cb9650787f46e
 
   const showToast = (message, type = 'info') => {
     setToastState({ isVisible: true, message, type });
@@ -75,7 +66,6 @@ export const RegisterForm = () => {
     setIsSubmitting(true);
     setErrors((prev) => ({ ...prev, form: undefined }));
 
-<<<<<<< HEAD
     setTimeout(() => {
       const result = register({ fullName, email, password });
       setIsSubmitting(false);
@@ -95,15 +85,6 @@ export const RegisterForm = () => {
         navigate('/dashboard');
       }, 600);
     }, 350);
-=======
-    register(fullName.trim(), email.trim().toLowerCase(), password)
-      .then(() => {
-        showToast('Account created successfully!', 'success');
-        setTimeout(() => navigate('/dashboard'), 500);
-      })
-      .catch((err) => showToast(err.message || 'Could not create account.', 'error'))
-      .finally(() => setIsSubmitting(false));
->>>>>>> 4f302b9a59bd8d987badac1eeb3cb9650787f46e
   };
 
   const handleSocialClick = (provider) => {

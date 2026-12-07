@@ -1,12 +1,6 @@
 import React, { useState } from 'react';
-<<<<<<< HEAD
 import { Link, useNavigate } from 'react-router-dom';
 import { Mail, ArrowRight, AlertCircle } from 'lucide-react';
-=======
-import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { useAppStore } from '../../context/AppStore';
-import { Mail, ArrowRight } from 'lucide-react';
->>>>>>> 4f302b9a59bd8d987badac1eeb3cb9650787f46e
 import Input from '../ui/Input';
 import Button from '../ui/Button';
 import PasswordInput from './PasswordInput';
@@ -24,12 +18,7 @@ export const LoginForm = () => {
   const [toastState, setToastState] = useState({ isVisible: false, message: '', type: 'info' });
 
   const navigate = useNavigate();
-<<<<<<< HEAD
   const { login, socialLogin } = useAuth();
-=======
-  const [params] = useSearchParams();
-  const { login } = useAppStore();
->>>>>>> 4f302b9a59bd8d987badac1eeb3cb9650787f46e
 
   const showToast = (message, type = 'info') => {
     setToastState({ isVisible: true, message, type });
@@ -60,7 +49,6 @@ export const LoginForm = () => {
     setIsSubmitting(true);
     setErrors((prev) => ({ ...prev, form: undefined }));
 
-<<<<<<< HEAD
     setTimeout(() => {
       const result = login({ email, password, rememberMe });
       setIsSubmitting(false);
@@ -76,16 +64,6 @@ export const LoginForm = () => {
         navigate('/dashboard');
       }, 600);
     }, 350);
-=======
-    login(email.trim().toLowerCase(), password)
-      .then(() => {
-        showToast('Signed in!', 'success');
-        const next = params.get('next');
-        setTimeout(() => navigate(next && next.startsWith('/') ? next : '/dashboard'), 500);
-      })
-      .catch((err) => showToast(err.message || 'Could not sign in.', 'error'))
-      .finally(() => setIsSubmitting(false));
->>>>>>> 4f302b9a59bd8d987badac1eeb3cb9650787f46e
   };
 
   const handleForgotPassword = (e) => {

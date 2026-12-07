@@ -1,11 +1,7 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { useParams, useNavigate, Link } from 'react-router-dom';
-<<<<<<< HEAD
 import { ArrowLeft, Heart, Share2, MapPin, ChevronDown, ChevronUp, MessageSquarePlus } from 'lucide-react';
 import { PLACES } from '../data/places';
-=======
-import { ArrowLeft, Heart, Share2, Sparkles, MapPin, ChevronDown, ChevronUp, MessageSquarePlus } from 'lucide-react';
->>>>>>> 4f302b9a59bd8d987badac1eeb3cb9650787f46e
 import Toast from '../components/ui/Toast';
 import Button from '../components/ui/Button';
 import PlaceCard from '../components/common/PlaceCard';
@@ -120,12 +116,8 @@ export const PlaceDetails = () => {
     return r.rating === activeStarFilter;
   });
 
-<<<<<<< HEAD
-  const nearbyPlaces = PLACES.filter((p) => p.id !== place.id).slice(0, 3);
-=======
   // Nearby places (excluding current)
-  const nearbyPlaces = allPlaces.filter((p) => p.id !== place.id).slice(0, 3);
->>>>>>> 4f302b9a59bd8d987badac1eeb3cb9650787f46e
+  const nearbyPlaces = (allPlaces.length ? allPlaces : PLACES).filter((p) => p.id !== place.id).slice(0, 3);
 
   return (
     <div className="space-y-8 py-2 max-w-5xl mx-auto text-slate-100">
