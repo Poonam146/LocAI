@@ -1,4 +1,6 @@
-export const PLACES = [
+import { EXTRA_PLACES } from './extraPlaces';
+
+const BASE_PLACES = [
   {
     id: 1,
     name: 'Roastery Coffee House',
@@ -383,3 +385,5 @@ export const PLACES = [
     ],
   },
 ];
+
+export const PLACES = [...BASE_PLACES, ...EXTRA_PLACES];

@@ -1,19 +1,21 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Star, MapPin, Heart, Sparkles, ArrowRight } from 'lucide-react';
 import { cn } from '../../utils/cn';
 import Badge from '../ui/Badge';
 import Button from '../ui/Button';
+import { useAppStore } from '../../context/AppStore';
 
-export const PlaceCard = ({ place, className }) => {
-  const [isSaved, setIsSaved] = useState(false);
+export const PlaceCard = ({ place, className, reason }) => {
+  const { isSaved: checkSaved, toggleSaved } = useAppStore();
   const navigate = useNavigate();
 
   if (!place) return null;
+  const isSaved = checkSaved(place.id);
 
   const toggleSave = (e) => {
     e.stopPropagation();
-    setIsSaved(!isSaved);
+    toggleSaved(place.id);
   };
 
   const handleNavigate = () => {
@@ -83,6 +85,12 @@ export const PlaceCard = ({ place, className }) => {
               <span className="text-[10px] text-amber-400/80 font-normal">({place.reviewCount})</span>
             </div>
           </div>
+
+          {reason && (
+            <p className="mt-2 text-xs font-medium text-indigo-700 bg-indigo-50 border border-indigo-100 rounded-lg px-2.5 py-1.5 flex gap-1.5">
+              <Sparkles className="w-3.5 h-3.5 shrink-0 mt-px text-indigo-500" /> <span>{reason}</span>
+            </p>
+          )}
 
           {/* Description */}
           <p className="text-xs text-slate-400 mt-2 line-clamp-2 leading-relaxed">

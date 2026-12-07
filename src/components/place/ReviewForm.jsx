@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { Star, X } from 'lucide-react';
 import Modal from '../ui/Modal';
 import Button from '../ui/Button';
-import { MOCK_USER } from '../../data/mockData';
 
 export const ReviewForm = ({ isOpen, onClose, onSubmitReview }) => {
   const [rating, setRating] = useState(5);
@@ -17,17 +16,7 @@ export const ReviewForm = ({ isOpen, onClose, onSubmitReview }) => {
       return;
     }
 
-    const newReview = {
-      id: Date.now(),
-      name: MOCK_USER.name,
-      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80',
-      rating,
-      date: 'Just now',
-      text: reviewText.trim(),
-      helpfulCount: 0,
-    };
-
-    onSubmitReview(newReview);
+    onSubmitReview({ rating, text: reviewText.trim() });
     setReviewText('');
     setError('');
     onClose();

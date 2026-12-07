@@ -1,10 +1,12 @@
-import React, { useState } from 'react';
+import React from 'react';
+import { useAppStore } from '../../context/AppStore';
 import { Navigation, Phone, Globe, Heart } from 'lucide-react';
 import Button from '../ui/Button';
 import { cn } from '../../utils/cn';
 
 export const PlaceActions = ({ place, onToast }) => {
-  const [isSaved, setIsSaved] = useState(false);
+  const { isSaved: checkSaved, toggleSaved } = useAppStore();
+  const isSaved = checkSaved(place?.id);
 
   const handleDirections = () => {
     onToast('Directions will be available when Maps integration is connected.');
@@ -19,7 +21,7 @@ export const PlaceActions = ({ place, onToast }) => {
   };
 
   const handleToggleSave = () => {
-    setIsSaved(!isSaved);
+    toggleSaved(place.id);
     onToast(isSaved ? 'Removed from saved places' : 'Saved to your collection!');
   };
 

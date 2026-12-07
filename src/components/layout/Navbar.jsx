@@ -14,12 +14,17 @@ import {
 } from 'lucide-react';
 import { cn } from '../../utils/cn';
 import Avatar from '../ui/Avatar';
+<<<<<<< HEAD
 import { useAuth } from '../../context/AuthContext';
 import { useTheme } from '../../context/ThemeContext';
+=======
+import { useAppStore } from '../../context/AppStore';
+>>>>>>> 4f302b9a59bd8d987badac1eeb3cb9650787f46e
 
 export const Navbar = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const navigate = useNavigate();
+<<<<<<< HEAD
   const { user, isAuthenticated, logout } = useAuth();
   const { isDark, toggleTheme } = useTheme();
 
@@ -28,6 +33,9 @@ export const Navbar = () => {
     closeMobileMenu();
     navigate('/login');
   };
+=======
+  const { user } = useAppStore();
+>>>>>>> 4f302b9a59bd8d987badac1eeb3cb9650787f46e
 
   const navItems = [
     { label: 'Home', path: '/' },
@@ -105,6 +113,7 @@ export const Navbar = () => {
               <Heart className="w-5 h-5" />
             </button>
 
+<<<<<<< HEAD
             {/* Theme Toggle Button */}
             <button
               onClick={toggleTheme}
@@ -155,6 +164,30 @@ export const Navbar = () => {
                   Create Account
                 </Link>
               </div>
+=======
+            <div className="h-4 w-px bg-slate-200 my-auto" />
+
+            {/* User Profile Avatar / Login */}
+            {user ? (
+              <button
+                onClick={() => navigate('/profile')}
+                className="flex items-center gap-2 p-1 rounded-full hover:bg-slate-100 transition-colors outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+                aria-label="User Profile"
+                title={`Logged in as ${user.name} (${user.email})`}
+              >
+                <Avatar name={user.name} size="sm" status="online" />
+                <span className="text-xs font-semibold text-slate-700 pr-1 hidden lg:inline">
+                  {user.name}
+                </span>
+              </button>
+            ) : (
+              <button
+                onClick={() => navigate('/login')}
+                className="px-3.5 py-2 rounded-lg text-xs font-semibold border border-slate-200 text-slate-700 hover:bg-slate-50"
+              >
+                Log in
+              </button>
+>>>>>>> 4f302b9a59bd8d987badac1eeb3cb9650787f46e
             )}
           </div>
 
@@ -231,6 +264,7 @@ export const Navbar = () => {
               <span>Saved Places</span>
             </NavLink>
 
+<<<<<<< HEAD
             {/* User Profile / Auth Mobile Links */}
             {isAuthenticated && user ? (
               <>
@@ -280,6 +314,27 @@ export const Navbar = () => {
                   <UserPlus className="w-4 h-4" />
                   <span>Sign Up</span>
                 </NavLink>
+=======
+            {/* User Profile Mobile Link */}
+            <NavLink
+              to={user ? '/profile' : '/login'}
+              onClick={closeMobileMenu}
+              className={({ isActive }) =>
+                cn(
+                  'flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors',
+                  isActive
+                    ? 'bg-indigo-50 text-indigo-700 font-semibold'
+                    : 'text-slate-600 hover:bg-slate-50'
+                )
+              }
+            >
+              <Avatar name={user?.name || 'Guest'} size="sm" />
+              <div className="flex flex-col">
+                <span className="text-sm font-medium text-slate-800 leading-tight">
+                  {user?.name || 'Log in'}
+                </span>
+                <span className="text-[11px] text-slate-400">{user?.email || 'Sign in to save places'}</span>
+>>>>>>> 4f302b9a59bd8d987badac1eeb3cb9650787f46e
               </div>
             )}
           </div>
