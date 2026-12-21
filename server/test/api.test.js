@@ -103,3 +103,23 @@ test('unknown route is a JSON 404', async () => {
   assert.equal(r.status, 404);
   assert.equal(r.body.error, 'Route not found');
 });
+
+test('place search rejects incomplete coordinates', async () => {
+  for (const query of ['lat=0', 'lng=0']) {
+    await request(app).get('/api/places?' + query).expect(400);
+  }
+});
+
+test('distance sort and radius use exact km even when display values tie', async (t) => {
+  const rows = [
+    { id: 1, latitude: 0, longitude: 0.0093 },
+    { id: 2, latitude: 0, longitude: 0.0089 },
+    { id: 3, latitude: 0, longitude: null, distance: 2 },
+  ];
+  t.mock.method(Place, 'find', () => ({ select: () => ({ lean: async () => rows }) }));
+  const url = '/api/places?lat=0&lng=0&sort=distance';
+  const all = await request(app).get(url).expect(200);
+  assert.deepEqual(all.body.places.map(p => [p.id, p.distance]), [[2, 1], [1, 1], [3, 2]]);
+  const near = await request(app).get(url + '&maxDistance=1').expect(200);
+  assert.deepEqual(near.body.places.map(p => p.id), [2]);
+});

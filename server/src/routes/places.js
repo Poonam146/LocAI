@@ -18,6 +18,8 @@ const listQuery = z.object({
   sort: z.enum(['relevance', 'rating', 'distance', 'price', 'reviews']).default('relevance'),
   lat: z.coerce.number().min(-90).max(90).optional(),
   lng: z.coerce.number().min(-180).max(180).optional(),
+}).refine(({ lat, lng }) => (lat === undefined) === (lng === undefined), {
+  message: 'Supply both lat and lng or omit both',
 });
 
 const escapeRegex = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -41,7 +43,9 @@ router.get('/', validate(listQuery, 'query'), asyncHandler(async (req, res) => {
   if (f.lat !== undefined && f.lng !== undefined) {
     places = places.map((p) => ({
       ...p,
-      distance: p.latitude != null ? Math.round(haversineKm(f.lat, f.lng, p.latitude, p.longitude) * 10) / 10 : p.distance,
+      distance: Number.isFinite(p.latitude) && Number.isFinite(p.longitude)
+        ? haversineKm(f.lat, f.lng, p.latitude, p.longitude)
+        : p.distance,
     }));
   }
   if (f.maxDistance) places = places.filter((p) => p.distance <= f.maxDistance);
@@ -54,6 +58,14 @@ router.get('/', validate(listQuery, 'query'), asyncHandler(async (req, res) => {
     relevance: (a, b) => (b.recommendedScore || 0) - (a.recommendedScore || 0),
   };
   places.sort(sorters[f.sort]);
+  // Keep full precision until after radius filtering and nearest-first sorting.
+  if (f.lat !== undefined) {
+    for (const p of places) {
+      if (Number.isFinite(p.latitude) && Number.isFinite(p.longitude)) {
+        p.distance = Math.round(p.distance * 10) / 10;
+      }
+    }
+  }
   res.json({ count: places.length, places });
 }));
 
